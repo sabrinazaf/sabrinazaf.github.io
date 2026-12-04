@@ -15,15 +15,26 @@ nav_order: 3.5
   <div id="films-stats" class="eats-stats" aria-label="At a glance"></div>
   <p id="films-hours-note" class="eats-note" style="margin-top:-1.8rem;margin-bottom:2.6rem"></p>
 
+
+
   <section>
-    <p class="eats-kicker">01 &middot; how I rate</p>
+    <p class="eats-kicker">01 &middot; the directors</p>
+    <h2>Directors, ranked by my score</h2>
+    <p class="eats-lede">Everyone I've rated three or more films by, highest average first. The bar is the average star rating out of 5; with only three to nine films each, treat the order as a rough guide.</p>
+    <div id="films-directors" class="eats-rows"></div>
+  </section>
+
+  <section>
+    <p class="eats-kicker">02 &middot; how I rate</p>
     <h2>Mostly threes</h2>
     <p class="eats-lede" id="films-dist-lede"></p>
     <div id="films-dist"></div>
   </section>
 
+
+
   <section>
-    <p class="eats-kicker">02 &middot; the pattern</p>
+    <p class="eats-kicker">03 &middot; the pattern</p>
     <h2>Two quick looks</h2>
     <p class="eats-lede">
       Each dot is a film (ratings come in half-star steps, so the dots are nudged apart vertically to stay visible).
@@ -45,7 +56,31 @@ nav_order: 3.5
   </section>
 
   <section>
-    <p class="eats-kicker">03 &middot; by decade</p>
+    <p class="eats-kicker">04 &middot; the extremes</p>
+    <h2>The best and the worst</h2>
+    <p class="eats-lede" id="films-ext-lede"></p>
+    <div id="films-ext-vs" class="eats-stats films-vs"></div>
+    <h3>What the two groups are made of</h3>
+    <div id="films-ext-key" class="eats-key"></div>
+    <div id="films-ext-bars" class="eats-rows"></div>
+    <ul id="films-ext-takes" class="eats-takes"></ul>
+    <p class="eats-note" id="films-ext-note"></p>
+    <div class="films-twocol">
+      <div>
+        <h3 id="films-top-h"></h3>
+        <ol id="films-top" class="films-mini"></ol>
+      </div>
+      <div>
+        <h3 id="films-bot-h"></h3>
+        <ol id="films-bot" class="films-mini"></ol>
+      </div>
+    </div>
+  </section>
+
+
+
+  <section>
+    <p class="eats-kicker">05 &middot; by decade</p>
     <h2>Where the good stuff is</h2>
     <p class="eats-lede">
       Average stars for the films from each decade, with 95% confidence intervals (wide where I've seen few).
@@ -55,22 +90,19 @@ nav_order: 3.5
     <div id="films-decades"></div>
   </section>
 
+
+
   <section>
-    <p class="eats-kicker">04 &middot; by genre</p>
+    <p class="eats-kicker">06 &middot; by genre</p>
     <h2>What I rate highest</h2>
     <p class="eats-lede" id="films-genres-lede"></p>
     <div id="films-genres"></div>
   </section>
 
-  <section>
-    <p class="eats-kicker">05 &middot; directors</p>
-    <h2>Repeat directors</h2>
-    <p class="eats-lede">Everyone I've rated three or more films by, most-watched first. The bar is the average star rating out of 5.</p>
-    <div id="films-directors" class="eats-rows"></div>
-  </section>
+
 
   <section>
-    <p class="eats-kicker">06 &middot; the list</p>
+    <p class="eats-kicker">07 &middot; the list</p>
     <h2>Everything I've rated</h2>
     <div class="eats-controls">
       <div class="eats-group" id="films-tabs" role="group" aria-label="Star rating"></div>
@@ -81,8 +113,10 @@ nav_order: 3.5
     <p class="eats-note">&hearts; = a film I've liked on Letterboxd. Genre, director, language and runtime come from Wikidata (public, CC0), matched by title and year; a few TV docuseries and stand-up specials have no record there.</p>
   </section>
 
+
+
   <section>
-    <p class="eats-kicker">07 &middot; the model</p>
+    <p class="eats-kicker">08 &middot; the model</p>
     <h2>What lines up with how I rate a film?</h2>
     <p class="eats-lede">
       I put the star rating on the left of a regression and tried a few things on the right: how old the film is,

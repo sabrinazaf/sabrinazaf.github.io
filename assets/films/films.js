@@ -170,7 +170,8 @@
 
   /* --------------------------------------------------------------- directors */
   function renderDirectors() {
-    var rows = S.d.analysis.directors, host = byId('films-directors');
+    var rows = S.d.analysis.directors.slice().sort(function (a, b) { return (b.mean - a.mean) || (b.n - a.n) || (a.name < b.name ? -1 : 1); }),
+      host = byId('films-directors');
     clear(host);
     rows.forEach(function (r) {
       var row = el('div', 'eats-row');
@@ -185,6 +186,90 @@
       row.appendChild(tr);
       host.appendChild(row);
     });
+  }
+
+
+  /* --------------------------------------------------- the best and the worst */
+  function renderExtremes() {
+    var d = S.d, e = d.analysis.extremes, top = [], bot = [];
+    d.films.forEach(function (f) {
+      if (f.r >= e.top_min) { top.push(f); }
+      if (f.r <= e.bottom_max) { bot.push(f); }
+    });
+    bot.sort(function (a, b) { return (a.r - b.r) || (a.y - b.y); });
+    byId('films-ext-lede').textContent = 'The ' + e.n_top + ' films I gave ' + starText(e.top_min) + '★ or more, set against the ' + e.n_bottom +
+      ' I gave ' + starText(e.bottom_max) + '★ or less: what do the two ends have in common, and where do they differ?';
+
+    var vs = byId('films-ext-vs');
+    clear(vs);
+    [['median release year', e.median_year, '', ''], ['median runtime in minutes', e.median_runtime, '', ' min']].forEach(function (t) {
+      var box = el('div', 'eats-stat');
+      box.appendChild(el('div', 'eats-stat-num', t[1].top + t[2] + ' vs ' + t[1].bottom + t[2]));
+      box.appendChild(el('div', 'eats-stat-label', t[0] + ': top vs. bottom (all films: ' + t[1].all + t[3] + ')'));
+      vs.appendChild(box);
+    });
+
+    var key = byId('films-ext-key');
+    clear(key);
+    var k1 = el('span'); k1.appendChild(el('span', 'eats-swatch')); k1.lastChild.style.background = 'var(--eats-hot)';
+    k1.appendChild(document.createTextNode('share of my top films'));
+    var k2 = el('span'); k2.appendChild(el('span', 'eats-swatch')); k2.lastChild.style.cssText = 'border:1px dashed var(--global-text-color-light);box-sizing:border-box';
+    k2.appendChild(document.createTextNode('share of my bottom films'));
+    key.appendChild(k1); key.appendChild(k2);
+
+    var host = byId('films-ext-bars');
+    clear(host);
+    function bar(kind, k, n) {
+      var line = el('div', 'eats-bar-line'), b = el('div', 'eats-bar ' + kind);
+      b.style.width = (k / n * 84) + '%';
+      line.appendChild(b);
+      line.appendChild(el('span', null, Math.round(k / n * 100) + '% (' + k + '/' + n + ')'));
+      return line;
+    }
+    e.rows.forEach(function (r) {
+      var row = el('div', 'eats-row');
+      row.appendChild(el('div', 'eats-row-label', r.label));
+      var tr = el('div', 'eats-track');
+      tr.appendChild(bar('eats-bar-ranked', r.top_k, r.top_n));
+      tr.appendChild(bar('eats-bar-want', r.bot_k, r.bot_n));
+      row.appendChild(tr);
+      host.appendChild(row);
+    });
+
+    var ul = byId('films-ext-takes'), clearGaps = e.rows.filter(function (r) { return r.p < 0.05; });
+    clear(ul);
+    clearGaps.forEach(function (r) {
+      var li = el('li', 'is-sig');
+      li.appendChild(el('b', null, r.label + ': '));
+      li.appendChild(document.createTextNode(Math.round(r.top_k / r.top_n * 100) + '% of my top films vs. ' + Math.round(r.bot_k / r.bot_n * 100) +
+        '% of my bottom ones (Fisher exact ' + (r.p < 0.001 ? 'p < 0.001' : 'p = ' + r.p.toFixed(3)) + ').'));
+      ul.appendChild(li);
+    });
+    function dirLine(list, word) {
+      if (!list.length) { return ''; }
+      return 'Two or more of my ' + word + ' films: ' + list.map(function (x) { return x[0] + ' (' + x[1] + ')'; }).join(', ') + '. ';
+    }
+    var li2 = el('li', '');
+    li2.appendChild(el('b', null, 'Directors: '));
+    li2.appendChild(document.createTextNode((dirLine(e.dirs_top, 'top') + dirLine(e.dirs_bottom, 'bottom')) || 'No director shows up twice at either end.'));
+    ul.appendChild(li2);
+    var topM = e.rows[0] ? e.rows[0].top_n : 0, botM = e.rows[0] ? e.rows[0].bot_n : 0;
+    byId('films-ext-note').textContent = 'Genre and language shares only count films with a public record (' + topM + ' of ' + e.n_top + ' top, ' + botM + ' of ' + e.n_bottom +
+      ' bottom); the unmatched ones are mostly TV docuseries and stand-up specials, which tend to sit at the low end, so the bottom group is undercounted there. ' +
+      'These are unadjusted comparisons of small groups across many categories, so read the p-values as suggestive.';
+
+    function mini(hostId, headId, list, title) {
+      byId(headId).textContent = title + ' (' + list.length + ')';
+      var ol = byId(hostId);
+      clear(ol);
+      list.forEach(function (f) {
+        var li = el('li', null, f.n);
+        li.appendChild(el('span', 'eats-sub', ' ' + f.y + ' · ' + starText(f.r) + '★'));
+        ol.appendChild(li);
+      });
+    }
+    mini('films-top', 'films-top-h', top, 'Top: ' + starText(e.top_min) + '★ and up');
+    mini('films-bot', 'films-bot-h', bot, 'Bottom: ' + starText(e.bottom_max) + '★ and below');
   }
 
   /* ----------------------------------------------------------------- scatter */
@@ -334,7 +419,7 @@
       if (f.d) { bits.push(f.d); }
       if (f.g) { bits.push(f.g.map(function (i) { return d.genres[i]; }).join(', ')); }
       if (f.t) { bits.push(f.t + ' min'); }
-      if (f.x) { bits.push('not in English'); }
+      if (f.x) { bits.push('foreign-language'); }
       box.appendChild(el('span', 'eats-sub', bits.join(' · ')));
       li.appendChild(box);
       ol.appendChild(li);
@@ -356,11 +441,12 @@
   function start(d) {
     S.d = d;
     renderStats();
+    renderDirectors();
     renderDist();
     renderScatters();
+    renderExtremes();
     renderDecades();
     renderGenres();
-    renderDirectors();
     initList();
     renderModel();
   }

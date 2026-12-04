@@ -173,6 +173,52 @@ def main():
     lang["diff_hi"] = round(float(a.mean() - b.mean() + 1.96 * se), 2)
     lang["p"] = float(tt.pvalue)
 
+    # ------------------------------------------------- top vs. bottom films
+    # Top = 4.5 stars or more, bottom = 2 stars or less (fixed up front; 2.5 is closer to "fine" than "bad").
+    TOP_MIN, BOTTOM_MAX = 4.5, 2.0
+    top, bot = df[df["stars"] >= TOP_MIN], df[df["stars"] <= BOTTOM_MAX]
+
+    def share(sub, mask_fn):
+        k = int(mask_fn(sub).sum())
+        return k, len(sub)
+
+    def fisher(k1, n1, k2, n2):
+        return float(stats.fisher_exact([[k1, n1 - k1], [k2, n2 - k2]])[1])
+
+    top_m, bot_m = top[top["has_meta"]], bot[bot["has_meta"]]
+    ex_rows = []
+    for g in GENRES:
+        k1, n1 = share(top_m, lambda d, g=g: d["genres"].map(lambda gs: g in gs))
+        k2, n2 = share(bot_m, lambda d, g=g: d["genres"].map(lambda gs: g in gs))
+        if k1 + k2 < 6:  # too few films in either group to say anything
+            continue
+        ex_rows.append({"label": g, "top_k": k1, "top_n": n1, "bot_k": k2, "bot_n": n2, "p": round(fisher(k1, n1, k2, n2), 4)})
+    k1, n1 = share(top_m, lambda d: d["foreign"])
+    k2, n2 = share(bot_m, lambda d: d["foreign"])
+    ex_rows.append({"label": "Foreign-language", "top_k": k1, "top_n": n1, "bot_k": k2, "bot_n": n2, "p": round(fisher(k1, n1, k2, n2), 4)})
+    k1, n1 = share(top, lambda d: d["year"] < 1980)
+    k2, n2 = share(bot, lambda d: d["year"] < 1980)
+    ex_rows.append({"label": "Released before 1980", "top_k": k1, "top_n": n1, "bot_k": k2, "bot_n": n2, "p": round(fisher(k1, n1, k2, n2), 4)})
+    ex_rows.sort(key=lambda r: -(r["top_k"] / r["top_n"] - r["bot_k"] / r["bot_n"]))
+
+    def med(d, col):
+        v = d[col].dropna().astype(float)
+        return int(round(float(v.median()))) if len(v) else None
+
+    def dirs_in(sub):
+        c = defaultdict(int)
+        for ds in sub["directors"]:
+            for x in ds:
+                c[x] += 1
+        return sorted(([k, v] for k, v in c.items() if v >= 2), key=lambda kv: (-kv[1], kv[0]))
+
+    extremes = {
+        "top_min": TOP_MIN, "bottom_max": BOTTOM_MAX, "n_top": int(len(top)), "n_bottom": int(len(bot)),
+        "median_year": {"top": med(top, "year"), "bottom": med(bot, "year"), "all": med(df, "year")},
+        "median_runtime": {"top": med(top_m, "runtime"), "bottom": med(bot_m, "runtime"), "all": med(meta_df, "runtime")},
+        "rows": ex_rows, "dirs_top": dirs_in(top), "dirs_bottom": dirs_in(bot),
+    }
+
     # ---------------------------------------------------------------- regression
     model_genres = [g for g in GENRES if int(meta_df["genres"].map(lambda gs, g=g: g in gs).sum()) >= MIN_GENRE_MODEL]
     md = df[df["has_meta"] & df["runtime"].notna()].copy()
@@ -185,7 +231,7 @@ def main():
     res = sm.OLS(y, sm.add_constant(X)).fit(cov_type="HC3")
     pred_meta = [
         ("age10", "Older film", "per 10 years older"),
-        ("foreign", "Not originally in English", "difference vs. English"),
+        ("foreign", "Foreign-language film", "difference vs. English-language"),
         ("runtime30", "Longer film", "per +30 minutes"),
     ] + [("g_" + g, g, "difference vs. films outside this genre") for g in model_genres]
     ci = res.conf_int()
@@ -255,7 +301,7 @@ def main():
         "films": films,
         "analysis": {
             "basics": basics, "dist": dist, "decades": decades, "genres": genre_rows, "directors": director_rows,
-            "language": lang, "coef": coef, "fit": fit, "spearman": spearman, "curves": curves,
+            "language": lang, "extremes": extremes, "coef": coef, "fit": fit, "spearman": spearman, "curves": curves,
             "method": {
                 "outcome": "star rating, 0.5 to 5",
                 "model": "OLS, HC3 robust SEs, 95% CI",
