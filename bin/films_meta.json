@@ -1,0 +1,6480 @@
+{
+ "10 Things I Hate About You|1999": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Gil Junger"
+  ],
+  "genres": [
+   "comedy drama",
+   "coming-of-age film",
+   "romantic comedy film",
+   "teen film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q169082",
+  "runtime": 97
+ },
+ "12 Angry Men|1957": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Sidney Lumet"
+  ],
+  "genres": [
+   "drama film",
+   "huis-clos film",
+   "trial film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q2345",
+  "runtime": 95
+ },
+ "12 Years a Slave|2013": {
+  "countries": [
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Steve McQueen"
+  ],
+  "genres": [
+   "biographical film",
+   "drama film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q3023357",
+  "runtime": 133
+ },
+ "2001: A Space Odyssey|1968": {
+  "countries": [
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Stanley Kubrick"
+  ],
+  "genres": [
+   "arthouse science fiction film",
+   "epic film",
+   "mystery film",
+   "space adventure film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q103474",
+  "runtime": 143
+ },
+ "21 Jump Street|2012": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Christopher Miller",
+   "Phil Lord"
+  ],
+  "genres": [
+   "action film",
+   "buddy cop film",
+   "buddy film",
+   "comedy film",
+   "crime film",
+   "teen film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q214014",
+  "runtime": 109
+ },
+ "22 Jump Street|2014": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Christopher Miller",
+   "Phil Lord"
+  ],
+  "genres": [
+   "action film",
+   "buddy cop film",
+   "comedy film",
+   "teen film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q15040917",
+  "runtime": 112
+ },
+ "3 Idiots|2009": {
+  "countries": [
+   "India"
+  ],
+  "directors": [
+   "Rajkumar Hirani"
+  ],
+  "genres": [
+   "buddy film",
+   "comedy drama",
+   "comedy film",
+   "drama film",
+   "musical film",
+   "romance film"
+  ],
+  "langs": [
+   "Hindi"
+  ],
+  "qid": "Q229633",
+  "runtime": 164
+ },
+ "A Clockwork Orange|1971": {
+  "countries": [
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Stanley Kubrick"
+  ],
+  "genres": [
+   "action film",
+   "arthouse science fiction film",
+   "black comedy film",
+   "comedy drama",
+   "crime comedy film",
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "dystopian film",
+   "exploitation film",
+   "mystery film",
+   "prison film",
+   "satirical film",
+   "science fiction film",
+   "thriller film"
+  ],
+  "langs": [
+   "English",
+   "Nadsat"
+  ],
+  "qid": "Q181086",
+  "runtime": 136
+ },
+ "A Hard Day's Night|1964": {
+  "countries": [
+   "United Kingdom"
+  ],
+  "directors": [
+   "Richard Lester"
+  ],
+  "genres": [
+   "comedy film",
+   "musical film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q913311",
+  "runtime": 87
+ },
+ "A Nightmare on Elm Street|1984": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Wes Craven"
+  ],
+  "genres": [
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "exploitation film",
+   "fantasy film",
+   "ghost film",
+   "horror film",
+   "independent film",
+   "psychological drama film",
+   "psychological thriller film",
+   "slasher film",
+   "splatter film",
+   "supernatural film",
+   "supernatural horror film",
+   "suspense film",
+   "teen film",
+   "teen horror film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q329434",
+  "runtime": 91
+ },
+ "A Streetcar Named Desire|1951": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Elia Kazan"
+  ],
+  "genres": [
+   "drama film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q212129",
+  "runtime": 120
+ },
+ "After Hours|1985": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Martin Scorsese"
+  ],
+  "genres": [
+   "black comedy film",
+   "comedy film",
+   "neo-noir"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q846209",
+  "runtime": 97
+ },
+ "Aladdin|1992": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "John Musker",
+   "Ron Clements"
+  ],
+  "genres": [
+   "cinematic fairy tale",
+   "fantasy comedy",
+   "musical film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q215518",
+  "runtime": 91
+ },
+ "Alien|1979": {
+  "countries": [
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Ridley Scott"
+  ],
+  "genres": [
+   "action film",
+   "adventure film",
+   "body horror film",
+   "fantasy film",
+   "girls with guns",
+   "horror film",
+   "monster film",
+   "mystery film",
+   "science fiction action film",
+   "science fiction film",
+   "science fiction horror film",
+   "suspense film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q103569",
+  "runtime": 117
+ },
+ "All About Eve|1950": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Joseph L. Mankiewicz"
+  ],
+  "genres": [
+   "comedy film",
+   "drama film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q200299",
+  "runtime": 138
+ },
+ "All the President's Men|1976": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Alan J. Pakula"
+  ],
+  "genres": [
+   "crime film",
+   "drama film",
+   "historical film",
+   "political thriller film"
+  ],
+  "langs": [
+   "English",
+   "Spanish"
+  ],
+  "qid": "Q466781",
+  "runtime": 138
+ },
+ "Almost Famous|2000": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Cameron Crowe"
+  ],
+  "genres": [
+   "comedy film",
+   "coming-of-age film",
+   "drama film",
+   "musical film",
+   "teen film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q726294",
+  "runtime": 122
+ },
+ "Alvin and the Chipmunks|2007": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Tim Hill"
+  ],
+  "genres": [
+   "Christmas film",
+   "comedy film",
+   "fantasy film",
+   "jukebox musical",
+   "live-action/animated film",
+   "musical film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q387348",
+  "runtime": 92
+ },
+ "American Beauty|1999": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Sam Mendes"
+  ],
+  "genres": [
+   "LGBTQ-related film",
+   "black comedy film",
+   "comedy drama",
+   "drama film",
+   "flashback film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q25139",
+  "runtime": 121
+ },
+ "American Graffiti|1973": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "George Lucas"
+  ],
+  "genres": [
+   "coming-of-age film",
+   "drama film",
+   "romantic comedy film",
+   "teen film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q375855",
+  "runtime": 110
+ },
+ "American History X|1998": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Tony Kaye"
+  ],
+  "genres": [
+   "crime film",
+   "drama film",
+   "independent film",
+   "prison film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q208572",
+  "runtime": 114
+ },
+ "American Hustle|2013": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "David O. Russell"
+  ],
+  "genres": [
+   "comedy film",
+   "crime film",
+   "drama film",
+   "heist film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q9013673",
+  "runtime": 138
+ },
+ "American Nightmare|2024": null,
+ "American Psycho|2000": {
+  "countries": [
+   "Canada",
+   "United States"
+  ],
+  "directors": [
+   "Mary Harron"
+  ],
+  "genres": [
+   "black comedy film",
+   "comedy horror",
+   "crime film",
+   "drama film",
+   "slasher film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q1405126",
+  "runtime": 102
+ },
+ "Amores Perros|2000": {
+  "countries": [
+   "Mexico"
+  ],
+  "directors": [
+   "Alejandro González Iñárritu"
+  ],
+  "genres": [
+   "drama film",
+   "flashback film",
+   "independent film",
+   "thriller film"
+  ],
+  "langs": [
+   "Spanish"
+  ],
+  "qid": "Q474098",
+  "runtime": 153
+ },
+ "Amélie|2001": {
+  "countries": [
+   "France"
+  ],
+  "directors": [
+   "Jean-Pierre Jeunet"
+  ],
+  "genres": [
+   "comedy film",
+   "drama film",
+   "magic realist film",
+   "romantic comedy film"
+  ],
+  "langs": [
+   "French"
+  ],
+  "qid": "Q484048",
+  "runtime": 122
+ },
+ "Anchorman: The Legend of Ron Burgundy|2004": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Adam McKay"
+  ],
+  "genres": [
+   "comedy film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q467076",
+  "runtime": 95
+ },
+ "Apocalypse Now|1979": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Francis Ford Coppola"
+  ],
+  "genres": [
+   "action film",
+   "adventure film",
+   "drama film",
+   "epic film",
+   "horror film",
+   "psychological drama film",
+   "psychological horror film",
+   "psychological thriller film",
+   "satirical film",
+   "thriller film",
+   "war drama",
+   "war film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q182692",
+  "runtime": 202
+ },
+ "Ashley Madison: Sex, Lies & Scandal|2024": null,
+ "Avatar|2009": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "James Cameron"
+  ],
+  "genres": [
+   "action film",
+   "adventure film",
+   "epic film",
+   "live-action/animated film",
+   "military science fiction",
+   "science fiction film",
+   "white savior film"
+  ],
+  "langs": [
+   "English",
+   "Na'vi"
+  ],
+  "qid": "Q24871",
+  "runtime": 162
+ },
+ "Aziz Ansari: Buried Alive|2013": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [],
+  "genres": [
+   "stand-up comedy"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q19865208",
+  "runtime": null
+ },
+ "Aziz Ansari: Right Now|2019": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Spike Jonze"
+  ],
+  "genres": [
+   "stand-up comedy"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q65032648",
+  "runtime": null
+ },
+ "Baby Driver|2017": {
+  "countries": [
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Edgar Wright"
+  ],
+  "genres": [
+   "action comedy film",
+   "action film",
+   "adventure film",
+   "crime comedy film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q23016644",
+  "runtime": 113
+ },
+ "Back to the Future|1985": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Robert Zemeckis"
+  ],
+  "genres": [
+   "adventure film",
+   "comedy film",
+   "science fiction film",
+   "teen film",
+   "time-travel film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q91540",
+  "runtime": 115
+ },
+ "Bad Vegan: Fame. Fraud. Fugitives.|2022": null,
+ "Battle Royale|2000": {
+  "countries": [
+   "Japan"
+  ],
+  "directors": [
+   "Kinji Fukasaku"
+  ],
+  "genres": [
+   "action film",
+   "drama film",
+   "dystopian film",
+   "splatter film",
+   "thriller film"
+  ],
+  "langs": [
+   "Japanese"
+  ],
+  "qid": "Q864592",
+  "runtime": 113
+ },
+ "Battleship Potemkin|1925": {
+  "countries": [
+   "Soviet Union"
+  ],
+  "directors": [
+   "Sergei Eisenstein"
+  ],
+  "genres": [
+   "drama film",
+   "historical drama",
+   "propaganda film",
+   "silent film"
+  ],
+  "langs": [
+   "Russian"
+  ],
+  "qid": "Q152350",
+  "runtime": 74
+ },
+ "Bikram: Yogi, Guru, Predator|2019": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Eva Orner"
+  ],
+  "genres": [
+   "documentary film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q78191890",
+  "runtime": 86
+ },
+ "Bill Burr: I'm Sorry You Feel That Way|2014": null,
+ "Bill Burr: Let It Go|2010": null,
+ "Bill Burr: Live at Red Rocks|2022": null,
+ "Bill Burr: Paper Tiger|2019": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Mike Binder"
+  ],
+  "genres": [],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q73791971",
+  "runtime": null
+ },
+ "Bill Burr: Walk Your Way Out|2017": null,
+ "Bill Burr: Why Do I Do This?|2008": null,
+ "Bill Burr: You People Are All The Same|2012": null,
+ "Bird Box|2018": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Susanne Bier"
+  ],
+  "genres": [
+   "drama film",
+   "horror film",
+   "post-apocalyptic film",
+   "science fiction film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q43370937",
+  "runtime": 124
+ },
+ "BlacKkKlansman|2018": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Spike Lee"
+  ],
+  "genres": [
+   "biographical film",
+   "crime film",
+   "drama film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q43370948",
+  "runtime": 135
+ },
+ "Black Swan|2010": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Darren Aronofsky"
+  ],
+  "genres": [
+   "LGBTQ-related film",
+   "drama film",
+   "horror film",
+   "magic realist film",
+   "psychological horror fiction",
+   "psychological thriller film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q180214",
+  "runtime": 108
+ },
+ "Blackfish|2013": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Gabriela Cowperthwaite"
+  ],
+  "genres": [
+   "documentary film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q4922844",
+  "runtime": 83
+ },
+ "Blade Runner|1982": {
+  "countries": [
+   "Hong Kong",
+   "United States"
+  ],
+  "directors": [
+   "Ridley Scott"
+  ],
+  "genres": [
+   "action film",
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "cyberpunk",
+   "drama film",
+   "dystopian film",
+   "film noir",
+   "neo-noir",
+   "science fiction film",
+   "tech noir",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q184843",
+  "runtime": 116
+ },
+ "Bling Ring: Hollywood Heist|2022": null,
+ "Blue Velvet|1986": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "David Lynch"
+  ],
+  "genres": [
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "erotic film",
+   "erotic thriller film",
+   "horror film",
+   "independent film",
+   "mystery film",
+   "neo-noir",
+   "psychological drama film",
+   "psychological horror film",
+   "psychological thriller film",
+   "romance film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q660950",
+  "runtime": 121
+ },
+ "Bohemian Rhapsody|2018": {
+  "countries": [
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Bryan Singer"
+  ],
+  "genres": [
+   "LGBTQ-related film",
+   "biographical film",
+   "drama film",
+   "musical film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q27894574",
+  "runtime": 134
+ },
+ "Bol|2011": {
+  "countries": [
+   "Pakistan"
+  ],
+  "directors": [
+   "Shoaib Mansoor"
+  ],
+  "genres": [
+   "LGBTQ-related film",
+   "drama film"
+  ],
+  "langs": [
+   "Urdu"
+  ],
+  "qid": "Q4938860",
+  "runtime": 151
+ },
+ "Bowling for Columbine|2002": {
+  "countries": [
+   "Canada",
+   "Germany",
+   "United States"
+  ],
+  "directors": [
+   "Michael Moore"
+  ],
+  "genres": [
+   "documentary film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q165394",
+  "runtime": 120
+ },
+ "Boyz n the Hood|1991": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "John Singleton"
+  ],
+  "genres": [
+   "coming-of-age film",
+   "crime film",
+   "drama film",
+   "hood film",
+   "romance film",
+   "teen film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q896103",
+  "runtime": 112
+ },
+ "Braveheart|1995": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Mel Gibson"
+  ],
+  "genres": [
+   "action film",
+   "biographical film",
+   "drama film",
+   "medieval film",
+   "war film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q162729",
+  "runtime": 177
+ },
+ "Breakfast at Tiffany's|1961": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Blake Edwards"
+  ],
+  "genres": [
+   "drama film",
+   "romantic comedy film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q193066",
+  "runtime": 110
+ },
+ "Burning|2018": {
+  "countries": [
+   "Japan",
+   "South Korea"
+  ],
+  "directors": [
+   "Lee Chang-dong"
+  ],
+  "genres": [
+   "drama film",
+   "thriller film"
+  ],
+  "langs": [
+   "Korean"
+  ],
+  "qid": "Q27964354",
+  "runtime": 148
+ },
+ "Butch Cassidy and the Sundance Kid|1969": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "George Roy Hill"
+  ],
+  "genres": [
+   "Western film",
+   "biographical film",
+   "buddy film",
+   "comedy drama"
+  ],
+  "langs": [
+   "English",
+   "Spanish"
+  ],
+  "qid": "Q232000",
+  "runtime": 105
+ },
+ "Casablanca|1942": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Michael Curtiz"
+  ],
+  "genres": [
+   "drama film",
+   "film noir",
+   "flashback film",
+   "romance film",
+   "war film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q132689",
+  "runtime": 102
+ },
+ "Casino|1995": {
+  "countries": [
+   "France",
+   "United States"
+  ],
+  "directors": [
+   "Martin Scorsese"
+  ],
+  "genres": [
+   "biographical film",
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "epic film",
+   "gangster film",
+   "mystery film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q220910",
+  "runtime": 178
+ },
+ "Chernobyl|2019": null,
+ "Chinatown|1974": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Roman Polanski"
+  ],
+  "genres": [
+   "crime thriller film",
+   "drama film",
+   "film noir",
+   "mystery film",
+   "neo-noir"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q644987",
+  "runtime": 133
+ },
+ "Chungking Express|1994": {
+  "countries": [
+   "Hong Kong"
+  ],
+  "directors": [
+   "Wong Kar-wai"
+  ],
+  "genres": [
+   "comedy drama",
+   "crime film",
+   "romance film"
+  ],
+  "langs": [
+   "Cantonese"
+  ],
+  "qid": "Q766263",
+  "runtime": 102
+ },
+ "Cinderella|1950": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Clyde Geronimi",
+   "Hamilton Luske",
+   "Wilfred Jackson"
+  ],
+  "genres": [
+   "cinematic fairy tale",
+   "family film",
+   "fantasy film",
+   "melodrama",
+   "musical film",
+   "musical play",
+   "romance film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q191753",
+  "runtime": 74
+ },
+ "Citizen Kane|1941": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Orson Welles"
+  ],
+  "genres": [
+   "biographical film",
+   "drama film",
+   "fiction film",
+   "flashback film",
+   "mystery film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q24815",
+  "runtime": 119
+ },
+ "Citizenfour|2014": {
+  "countries": [
+   "Germany",
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Laura Poitras"
+  ],
+  "genres": [
+   "documentary film"
+  ],
+  "langs": [
+   "English",
+   "German",
+   "Portuguese"
+  ],
+  "qid": "Q18218448",
+  "runtime": 114
+ },
+ "City of God|2002": {
+  "countries": [
+   "Brazil",
+   "France"
+  ],
+  "directors": [
+   "Fernando Meirelles",
+   "Kátia Lund"
+  ],
+  "genres": [
+   "coming-of-age film",
+   "crime film",
+   "drama film",
+   "hood film"
+  ],
+  "langs": [
+   "Portuguese"
+  ],
+  "qid": "Q220741",
+  "runtime": 128
+ },
+ "Clerks|1994": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Kevin Smith"
+  ],
+  "genres": [
+   "buddy film",
+   "comedy film",
+   "drama film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q747877",
+  "runtime": 92
+ },
+ "Clueless|1995": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Amy Heckerling"
+  ],
+  "genres": [
+   "LGBTQ-related film",
+   "comedy film",
+   "coming-of-age film",
+   "romantic comedy film",
+   "teen film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q931165",
+  "runtime": 97
+ },
+ "Conversations with a Killer: The John Wayne Gacy Tapes|2022": null,
+ "Cool Hand Luke|1967": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Stuart Rosenberg"
+  ],
+  "genres": [
+   "drama film",
+   "prison film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q684150",
+  "runtime": 123
+ },
+ "Crash|2004": null,
+ "Creep|2014": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Patrick Brice"
+  ],
+  "genres": [
+   "found footage film",
+   "horror film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q16952632",
+  "runtime": 77
+ },
+ "Dallas Buyers Club|2013": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Jean-Marc Vallée"
+  ],
+  "genres": [
+   "LGBTQ-related film",
+   "biographical film",
+   "drama film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q3520498",
+  "runtime": 117
+ },
+ "Die Hard|1988": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "John McTiernan"
+  ],
+  "genres": [
+   "Christmas film",
+   "action film",
+   "action thriller",
+   "heist film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q105598",
+  "runtime": 131
+ },
+ "Dirty Dancing|1987": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Emile Ardolino"
+  ],
+  "genres": [
+   "dance film",
+   "drama film",
+   "musical film",
+   "romance film",
+   "teen film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q253978",
+  "runtime": 100
+ },
+ "Dirty Harry|1971": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Don Siegel"
+  ],
+  "genres": [
+   "action film",
+   "action thriller",
+   "crime thriller film",
+   "vigilante film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q110206",
+  "runtime": 102
+ },
+ "District 9|2009": {
+  "countries": [
+   "New Zealand",
+   "South Africa",
+   "United States"
+  ],
+  "directors": [
+   "Neill Blomkamp"
+  ],
+  "genres": [
+   "action film",
+   "action thriller",
+   "adventure film",
+   "biopunk",
+   "drama film",
+   "dystopian film",
+   "horror film",
+   "independent film",
+   "mockumentary",
+   "science fiction action film",
+   "science fiction film",
+   "science fiction horror film",
+   "suspense film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q201819",
+  "runtime": 112
+ },
+ "Django Unchained|2012": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Quentin Tarantino"
+  ],
+  "genres": [
+   "Western film",
+   "action film",
+   "blaxploitation film",
+   "comedy drama",
+   "drama film",
+   "historical drama film",
+   "historical film",
+   "revisionist Western"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q571032",
+  "runtime": 165
+ },
+ "Don't Die: The Man Who Wants to Live Forever|2025": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Chris Smith"
+  ],
+  "genres": [
+   "documentary film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q131754316",
+  "runtime": 88
+ },
+ "Don't F**k with Cats: Hunting an Internet Killer|2019": null,
+ "Donnie Darko|2001": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Richard Kelly"
+  ],
+  "genres": [
+   "comedy drama",
+   "comedy film",
+   "comedy horror film",
+   "drama film",
+   "fantasy film",
+   "horror film",
+   "magic realist film",
+   "mystery film",
+   "psychological drama film",
+   "psychological horror film",
+   "psychological thriller film",
+   "science fiction film",
+   "science fiction horror film",
+   "suspense film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q426828",
+  "runtime": 134
+ },
+ "Dr. No|1962": {
+  "countries": [
+   "United Kingdom"
+  ],
+  "directors": [
+   "Terence Young"
+  ],
+  "genres": [
+   "action film",
+   "adventure film",
+   "spy film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q102754",
+  "runtime": 105
+ },
+ "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb|1964": {
+  "countries": [
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Stanley Kubrick"
+  ],
+  "genres": [
+   "black comedy film",
+   "comedy film",
+   "war film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q105702",
+  "runtime": 102
+ },
+ "Drive|2011": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Nicolas Winding Refn"
+  ],
+  "genres": [
+   "crime film",
+   "drama film",
+   "neo-noir",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q732960",
+  "runtime": 100
+ },
+ "Dunkirk|2017": {
+  "countries": [
+   "France",
+   "Netherlands",
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Christopher Nolan"
+  ],
+  "genres": [
+   "drama film",
+   "historical film",
+   "war film"
+  ],
+  "langs": [
+   "English",
+   "French",
+   "German"
+  ],
+  "qid": "Q21935651",
+  "runtime": 106
+ },
+ "Easy A|2010": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Will Gluck"
+  ],
+  "genres": [
+   "LGBTQ-related film",
+   "romantic comedy film",
+   "teen film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q817266",
+  "runtime": 92
+ },
+ "Eighth Grade|2018": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Bo Burnham"
+  ],
+  "genres": [
+   "comedy drama",
+   "drama film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q47265121",
+  "runtime": 94
+ },
+ "El Camino: A Breaking Bad Movie|2019": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Vince Gilligan"
+  ],
+  "genres": [
+   "crime film",
+   "drama film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q61741521",
+  "runtime": 122
+ },
+ "Enron: The Smartest Guys in the Room|2005": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Alex Gibney"
+  ],
+  "genres": [
+   "documentary film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q1344190",
+  "runtime": 109
+ },
+ "Evil Genius|2018": null,
+ "Ex Machina|2015": {
+  "countries": [
+   "United Kingdom"
+  ],
+  "directors": [
+   "Alex Garland"
+  ],
+  "genres": [
+   "arthouse science fiction film",
+   "drama film",
+   "psychological thriller film",
+   "science fiction film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q16635326",
+  "runtime": 108
+ },
+ "Exit Through the Gift Shop|2010": {
+  "countries": [
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Banksy"
+  ],
+  "genres": [
+   "documentary film",
+   "independent film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q1119322",
+  "runtime": 87
+ },
+ "Eyes Wide Shut|1999": {
+  "countries": [
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Stanley Kubrick"
+  ],
+  "genres": [
+   "Christmas film",
+   "drama film",
+   "erotic drama film",
+   "erotic film",
+   "erotic thriller",
+   "melodrama",
+   "mystery film",
+   "psychological drama film",
+   "psychological thriller film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q209481",
+  "runtime": 159
+ },
+ "Fahrenheit 9/11|2004": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Michael Moore"
+  ],
+  "genres": [
+   "documentary film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q221852",
+  "runtime": 122
+ },
+ "Fallen Angels|1995": {
+  "countries": [
+   "Hong Kong"
+  ],
+  "directors": [
+   "Wong Kar-wai"
+  ],
+  "genres": [
+   "comedy drama",
+   "crime film",
+   "drama film",
+   "romance film"
+  ],
+  "langs": [
+   "Cantonese",
+   "English",
+   "Japanese",
+   "Mandarin"
+  ],
+  "qid": "Q1353408",
+  "runtime": 91
+ },
+ "Fantastic Mr. Fox|2009": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Wes Anderson"
+  ],
+  "genres": [
+   "action film",
+   "comedy film",
+   "family film",
+   "melodrama"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q465275",
+  "runtime": 87
+ },
+ "Fargo|1996": {
+  "countries": [
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Ethan Coen",
+   "Joel Coen"
+  ],
+  "genres": [
+   "action film",
+   "black comedy film",
+   "comedy drama",
+   "comedy film",
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "film noir",
+   "mystery film",
+   "neo-noir",
+   "police procedural film",
+   "suspense film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q222720",
+  "runtime": 98
+ },
+ "Fast Times at Ridgemont High|1982": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Amy Heckerling"
+  ],
+  "genres": [
+   "comedy film",
+   "coming-of-age film",
+   "drama film",
+   "teen film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q1302846",
+  "runtime": 88
+ },
+ "Fences|2016": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Denzel Washington"
+  ],
+  "genres": [
+   "drama film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q25136220",
+  "runtime": 139
+ },
+ "Ferris Bueller's Day Off|1986": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "John Hughes"
+  ],
+  "genres": [
+   "comedy film",
+   "coming-of-age film",
+   "teen film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q498906",
+  "runtime": 103
+ },
+ "Fight Club|1999": {
+  "countries": [
+   "Germany",
+   "United States"
+  ],
+  "directors": [
+   "David Fincher"
+  ],
+  "genres": [
+   "drama film",
+   "flashback film",
+   "psychological thriller",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q190050",
+  "runtime": 139
+ },
+ "Frozen|2013": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Chris Buck",
+   "Jennifer Lee"
+  ],
+  "genres": [
+   "cinematic fairy tale",
+   "comedy drama",
+   "comedy film",
+   "coming-of-age film",
+   "family film",
+   "fantasy film",
+   "musical film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q246283",
+  "runtime": 101
+ },
+ "Fruitvale Station|2013": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Ryan Coogler"
+  ],
+  "genres": [
+   "biographical film",
+   "drama film",
+   "romance film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q3788751",
+  "runtime": 85
+ },
+ "Full Metal Jacket|1987": {
+  "countries": [
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Stanley Kubrick"
+  ],
+  "genres": [
+   "drama film",
+   "war film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q243439",
+  "runtime": 116
+ },
+ "Fyre|2018": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Chris Smith"
+  ],
+  "genres": [
+   "documentary film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q60683337",
+  "runtime": 108
+ },
+ "Gentlemen Prefer Blondes|1953": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Howard Hawks"
+  ],
+  "genres": [
+   "comedy film",
+   "drama film",
+   "musical film",
+   "romantic comedy"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q383355",
+  "runtime": 88
+ },
+ "Get Gotti|2023": null,
+ "Get Out|2017": {
+  "countries": [
+   "Japan",
+   "United States"
+  ],
+  "directors": [
+   "Jordan Peele"
+  ],
+  "genres": [
+   "comedy horror",
+   "horror film",
+   "mystery film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q25136235",
+  "runtime": 104
+ },
+ "Ghislaine Maxwell: Filthy Rich|2022": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Maiken Baird"
+  ],
+  "genres": [
+   "documentary film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q115514059",
+  "runtime": null
+ },
+ "Girl, Interrupted|1999": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "James Mangold"
+  ],
+  "genres": [
+   "biographical film",
+   "coming-of-age film",
+   "drama film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q463101",
+  "runtime": 122
+ },
+ "Gladiator|2000": {
+  "countries": [
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Ridley Scott"
+  ],
+  "genres": [
+   "action film",
+   "adventure film",
+   "drama film",
+   "epic film",
+   "historical drama film",
+   "historical film",
+   "melodrama",
+   "sword-and-sandal film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q128518",
+  "runtime": 155
+ },
+ "Glengarry Glen Ross|1992": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "James Foley"
+  ],
+  "genres": [
+   "crime film",
+   "drama film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q844068",
+  "runtime": 96
+ },
+ "Gomorrah|2008": {
+  "countries": [
+   "Italy"
+  ],
+  "directors": [
+   "Matteo Garrone"
+  ],
+  "genres": [
+   "crime film",
+   "drama film",
+   "thriller film"
+  ],
+  "langs": [
+   "Italian",
+   "Neapolitan"
+  ],
+  "qid": "Q1165770",
+  "runtime": 135
+ },
+ "Gone Girl|2014": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "David Fincher"
+  ],
+  "genres": [
+   "crime film",
+   "crime thriller film",
+   "detective film",
+   "drama film",
+   "mystery film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q14920425",
+  "runtime": 149
+ },
+ "Good Time|2017": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Benny Safdie",
+   "Josh Safdie"
+  ],
+  "genres": [
+   "crime film",
+   "drama film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q22350752",
+  "runtime": 99
+ },
+ "Good Will Hunting|1997": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Gus Van Sant"
+  ],
+  "genres": [
+   "coming-of-age film",
+   "drama film",
+   "romance film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q193835",
+  "runtime": 126
+ },
+ "GoodFellas|1990": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Martin Scorsese"
+  ],
+  "genres": [
+   "biographical film",
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "gangster film",
+   "historical drama film",
+   "historical film",
+   "period drama film",
+   "police procedural film",
+   "suspense film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q42047",
+  "runtime": 145
+ },
+ "Gran Torino|2008": {
+  "countries": [
+   "Australia",
+   "Germany",
+   "United States"
+  ],
+  "directors": [
+   "Clint Eastwood"
+  ],
+  "genres": [
+   "crime film",
+   "drama film",
+   "white savior film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q126699",
+  "runtime": 116
+ },
+ "Grease|1978": {
+  "countries": [
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Randal Kleiser"
+  ],
+  "genres": [
+   "musical film",
+   "romantic comedy film",
+   "teen film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q267721",
+  "runtime": 110
+ },
+ "Halloween|1978": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "John Carpenter"
+  ],
+  "genres": [
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "horror film",
+   "independent film",
+   "mystery film",
+   "slasher film",
+   "teen film",
+   "teen horror film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q221103",
+  "runtime": 92
+ },
+ "Harry Potter and the Prisoner of Azkaban|2004": {
+  "countries": [
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Alfonso Cuarón"
+  ],
+  "genres": [
+   "adventure film",
+   "children's film",
+   "fantasy film",
+   "time-travel film",
+   "werewolf film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q102448",
+  "runtime": 141
+ },
+ "Heathers|1989": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Michael Lehmann"
+  ],
+  "genres": [
+   "comedy film",
+   "coming-of-age film",
+   "mystery film",
+   "teen film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q1551916",
+  "runtime": 103
+ },
+ "Heat|1995": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Michael Mann"
+  ],
+  "genres": [
+   "action film",
+   "adventure film",
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "epic film",
+   "gangster film",
+   "heist film",
+   "mystery film",
+   "neo-noir",
+   "psychological drama film",
+   "psychological thriller film",
+   "suspense film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q42198",
+  "runtime": 170
+ },
+ "Heretic|2024": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Bryan Woods",
+   "Scott Beck"
+  ],
+  "genres": [
+   "horror film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q122933268",
+  "runtime": 110
+ },
+ "Her|2013": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Spike Jonze"
+  ],
+  "genres": [
+   "arthouse science fiction film",
+   "comedy film",
+   "drama film",
+   "romantic comedy film",
+   "science fiction film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q788822",
+  "runtime": 126
+ },
+ "Home Alone|1990": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Chris Columbus"
+  ],
+  "genres": [
+   "Christmas film",
+   "adventure film",
+   "comedy film",
+   "family film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q105031",
+  "runtime": 103
+ },
+ "Hustlers|2019": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Lorene Scafaria"
+  ],
+  "genres": [
+   "comedy drama",
+   "crime film",
+   "drama film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q61951916",
+  "runtime": 110
+ },
+ "HyperNormalisation|2016": {
+  "countries": [
+   "United Kingdom"
+  ],
+  "directors": [
+   "Adam Curtis"
+  ],
+  "genres": [
+   "documentary film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q27518177",
+  "runtime": null
+ },
+ "I, Tonya|2017": {
+  "countries": [
+   "France",
+   "United States"
+  ],
+  "directors": [
+   "Craig Gillespie"
+  ],
+  "genres": [
+   "biographical film",
+   "black comedy film",
+   "drama film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q28369564",
+  "runtime": 119
+ },
+ "In Bruges|2008": {
+  "countries": [
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Martin McDonagh"
+  ],
+  "genres": [
+   "Christmas film",
+   "action film",
+   "buddy film",
+   "comedy film",
+   "crime film",
+   "drama film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q244931",
+  "runtime": 108
+ },
+ "In the Mood for Love|2000": {
+  "countries": [
+   "France",
+   "Hong Kong",
+   "Thailand"
+  ],
+  "directors": [
+   "Wong Kar-wai"
+  ],
+  "genres": [
+   "drama film",
+   "romance film"
+  ],
+  "langs": [
+   "Cantonese"
+  ],
+  "qid": "Q1056853",
+  "runtime": 98
+ },
+ "Inception|2010": {
+  "countries": [
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Christopher Nolan"
+  ],
+  "genres": [
+   "action film",
+   "adventure film",
+   "drama film",
+   "heist film",
+   "mystery film",
+   "science fiction action film",
+   "science fiction film",
+   "thriller film"
+  ],
+  "langs": [
+   "English",
+   "French",
+   "Japanese"
+  ],
+  "qid": "Q25188",
+  "runtime": 148
+ },
+ "It Follows|2014": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "David Robert Mitchell"
+  ],
+  "genres": [
+   "horror film",
+   "psychological horror fiction",
+   "supernatural fiction"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q16547881",
+  "runtime": 100
+ },
+ "It|2017": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Andy Muschietti"
+  ],
+  "genres": [
+   "coming-of-age film",
+   "contemporary fantasy",
+   "fantasy film",
+   "horror film",
+   "mystery film",
+   "psychological thriller film",
+   "supernatural film",
+   "supernatural horror film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q25136484",
+  "runtime": 135
+ },
+ "Jab We Met|2007": {
+  "countries": [
+   "India"
+  ],
+  "directors": [
+   "Imtiaz Ali"
+  ],
+  "genres": [
+   "comedy film",
+   "drama film",
+   "romance film"
+  ],
+  "langs": [
+   "Hindi"
+  ],
+  "qid": "Q1520721",
+  "runtime": 142
+ },
+ "Jackie Brown|1997": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Quentin Tarantino"
+  ],
+  "genres": [
+   "blaxploitation film",
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "gangster film",
+   "heist film",
+   "independent film",
+   "neo-noir",
+   "suspense film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q431252",
+  "runtime": 154
+ },
+ "Jaws|1975": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Steven Spielberg"
+  ],
+  "genres": [
+   "adventure film",
+   "horror film",
+   "natural horror film",
+   "science fiction film",
+   "science fiction horror film",
+   "survival film",
+   "suspense film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q189505",
+  "runtime": 130
+ },
+ "Jeffrey Epstein: Filthy Rich|2020": null,
+ "Jerry Springer: Fights, Camera, Action|2025": null,
+ "John Wick|2014": {
+  "countries": [
+   "Canada",
+   "People's Republic of China",
+   "United States"
+  ],
+  "directors": [
+   "Chad Stahelski",
+   "David Leitch"
+  ],
+  "genres": [
+   "action film",
+   "crime thriller film",
+   "thriller film"
+  ],
+  "langs": [
+   "English",
+   "Hungarian",
+   "Russian"
+  ],
+  "qid": "Q15732802",
+  "runtime": 101
+ },
+ "Joker|2019": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Todd Phillips"
+  ],
+  "genres": [
+   "crime film",
+   "drama film",
+   "psychological thriller film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q42759035",
+  "runtime": 122
+ },
+ "Jonestown: The Life and Death of Peoples Temple|2006": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Stanley Nelson Jr."
+  ],
+  "genres": [
+   "documentary film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q6275420",
+  "runtime": 86
+ },
+ "Kevin Hart: Laugh at My Pain|2011": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Tim Story"
+  ],
+  "genres": [
+   "documentary film",
+   "stand-up comedy"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q6396451",
+  "runtime": 89
+ },
+ "Kevin Hart: Let Me Explain|2013": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Tim Story"
+  ],
+  "genres": [
+   "comedy film",
+   "stand-up comedy"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q16158743",
+  "runtime": 75
+ },
+ "Kevin Hart: Seriously Funny|2010": null,
+ "Kevin Hart: What Now?|2016": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Tim Story"
+  ],
+  "genres": [
+   "comedy film",
+   "documentary film",
+   "stand-up comedy"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q20926268",
+  "runtime": 96
+ },
+ "Kill Bill: Vol. 1|2003": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Quentin Tarantino"
+  ],
+  "genres": [
+   "action film",
+   "action thriller",
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "girls with guns",
+   "martial arts film",
+   "neo-noir",
+   "samurai cinema",
+   "splatter film",
+   "thriller film",
+   "vigilante film",
+   "wuxia film"
+  ],
+  "langs": [
+   "English",
+   "Japanese"
+  ],
+  "qid": "Q165325",
+  "runtime": 110
+ },
+ "Kiss of Death|1947": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Henry Hathaway"
+  ],
+  "genres": [
+   "Christmas film",
+   "action film",
+   "adventure film",
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "film noir",
+   "gangster film",
+   "mystery film",
+   "prison film",
+   "psychological drama film",
+   "psychological thriller film",
+   "suspense film",
+   "thriller film",
+   "war film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q1197547",
+  "runtime": 98
+ },
+ "Knives Out|2019": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Rian Johnson"
+  ],
+  "genres": [
+   "comedy film",
+   "crime film",
+   "drama film",
+   "mystery film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q57982486",
+  "runtime": 130
+ },
+ "Kung Fu Panda|2008": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "John Stevenson",
+   "Mark Osborne"
+  ],
+  "genres": [
+   "action film",
+   "adventure film",
+   "comedy film",
+   "family film",
+   "flashback film",
+   "kung fu film",
+   "wuxia"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q129193",
+  "runtime": 92
+ },
+ "L'Eclisse|1962": null,
+ "L.A. Confidential|1997": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Curtis Hanson"
+  ],
+  "genres": [
+   "action film",
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "mystery film",
+   "neo-noir",
+   "police procedural film",
+   "suspense film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q339876",
+  "runtime": 132
+ },
+ "LA 92|2017": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Daniel Lindsay",
+   "T. J. Martin"
+  ],
+  "genres": [
+   "documentary film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q39073171",
+  "runtime": 114
+ },
+ "La Haine|1995": {
+  "countries": [
+   "France"
+  ],
+  "directors": [
+   "Mathieu Kassovitz"
+  ],
+  "genres": [
+   "crime film",
+   "drama film",
+   "hood film"
+  ],
+  "langs": [
+   "French"
+  ],
+  "qid": "Q466101",
+  "runtime": 96
+ },
+ "La La Land|2016": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Damien Chazelle"
+  ],
+  "genres": [
+   "comedy drama",
+   "comedy film",
+   "dance film",
+   "drama film",
+   "musical film",
+   "romance film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q20856802",
+  "runtime": 128
+ },
+ "Labyrinth|1986": {
+  "countries": [
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Jim Henson"
+  ],
+  "genres": [
+   "adventure film",
+   "children's film",
+   "coming-of-age film",
+   "fantasy film",
+   "musical film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q278053",
+  "runtime": 97
+ },
+ "Lady Bird|2017": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Greta Gerwig"
+  ],
+  "genres": [
+   "LGBTQ-related film",
+   "comedy drama",
+   "drama film",
+   "tragicomedy"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q27480769",
+  "runtime": 93
+ },
+ "Lady and the Tramp|1955": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Clyde Geronimi",
+   "Hamilton Luske",
+   "Wilfred Jackson"
+  ],
+  "genres": [
+   "fantasy film",
+   "musical film",
+   "romantic comedy film",
+   "traditionally animated film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q172284",
+  "runtime": 75
+ },
+ "Le Cercle Rouge|1970": null,
+ "Le Samouraï|1967": {
+  "countries": [
+   "France",
+   "Italy"
+  ],
+  "directors": [
+   "Jean-Pierre Melville"
+  ],
+  "genres": [
+   "crime film",
+   "drama film",
+   "neo-noir"
+  ],
+  "langs": [
+   "French"
+  ],
+  "qid": "Q618499",
+  "runtime": 98
+ },
+ "Lincoln|2012": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Steven Spielberg"
+  ],
+  "genres": [
+   "biographical film",
+   "drama film",
+   "historical film",
+   "trial film",
+   "war film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q32433",
+  "runtime": 150
+ },
+ "Lost Highway|1997": {
+  "countries": [
+   "France",
+   "United States"
+  ],
+  "directors": [
+   "David Lynch"
+  ],
+  "genres": [
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "fantasy film",
+   "film noir",
+   "horror film",
+   "mystery film",
+   "neo-noir",
+   "psychological drama film",
+   "psychological horror film",
+   "psychological thriller film",
+   "surrealist film",
+   "suspense film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q289204",
+  "runtime": 135
+ },
+ "Lost in Translation|2003": {
+  "countries": [
+   "Japan",
+   "United States"
+  ],
+  "directors": [
+   "Sofia Coppola"
+  ],
+  "genres": [
+   "drama film",
+   "independent film",
+   "romantic comedy film"
+  ],
+  "langs": [
+   "English",
+   "French",
+   "German",
+   "Japanese"
+  ],
+  "qid": "Q107270",
+  "runtime": 97
+ },
+ "Louis C.K.: Hilarious|2010": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Louis C.K."
+  ],
+  "genres": [],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q12124779",
+  "runtime": null
+ },
+ "Lover, Stalker, Killer|2024": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [],
+  "genres": [],
+  "langs": [],
+  "qid": "Q124479777",
+  "runtime": null
+ },
+ "LuLaRich|2021": null,
+ "Léon: The Professional|1994": {
+  "countries": [
+   "France",
+   "United States"
+  ],
+  "directors": [
+   "Luc Besson"
+  ],
+  "genres": [
+   "action film",
+   "buddy film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "gangster film",
+   "mystery film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q484675",
+  "runtime": 110
+ },
+ "Made You Look: A True Story About Fake Art|2020": {
+  "countries": [
+   "Canada"
+  ],
+  "directors": [
+   "Barry Avrich"
+  ],
+  "genres": [
+   "documentary film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q105695139",
+  "runtime": 94
+ },
+ "Madoff: The Monster of Wall Street|2023": null,
+ "Malcolm X|1992": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Spike Lee"
+  ],
+  "genres": [
+   "biographical film",
+   "drama film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q923925",
+  "runtime": 201
+ },
+ "Mamma Mia!|2008": {
+  "countries": [
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Phyllida Lloyd"
+  ],
+  "genres": [
+   "musical comedy",
+   "musical film",
+   "romantic comedy"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q188850",
+  "runtime": 108
+ },
+ "Mary Poppins|1964": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Robert Stevenson"
+  ],
+  "genres": [
+   "comedy film",
+   "family film",
+   "fantasy film",
+   "live-action/animated film",
+   "musical film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q209170",
+  "runtime": 140
+ },
+ "Mean Girls|2004": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Mark Waters"
+  ],
+  "genres": [
+   "LGBTQ-related film",
+   "comedy film",
+   "romantic comedy film",
+   "teen film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q631103",
+  "runtime": 97
+ },
+ "Mean Streets|1973": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Martin Scorsese"
+  ],
+  "genres": [
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "gangster film",
+   "mystery film",
+   "neo-noir",
+   "romance film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q841335",
+  "runtime": 119
+ },
+ "Meet the Parents|2000": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Jay Roach"
+  ],
+  "genres": [
+   "comedy film",
+   "romantic comedy film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q623724",
+  "runtime": 103
+ },
+ "Megamind|2010": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Tom McGrath"
+  ],
+  "genres": [
+   "action film",
+   "comedy film",
+   "family film",
+   "science fiction film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q81205",
+  "runtime": 96
+ },
+ "Memento|2000": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Christopher Nolan"
+  ],
+  "genres": [
+   "crime film",
+   "drama film",
+   "film based on a literary work",
+   "film noir",
+   "flashback film",
+   "horror film",
+   "mystery film",
+   "neo-noir",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q190525",
+  "runtime": 113
+ },
+ "Memories of Murder|2003": {
+  "countries": [
+   "South Korea"
+  ],
+  "directors": [
+   "Bong Joon-ho"
+  ],
+  "genres": [
+   "black comedy",
+   "crime thriller film",
+   "detective fiction",
+   "drama fiction",
+   "drama film",
+   "mystery film",
+   "police procedural film",
+   "satire"
+  ],
+  "langs": [
+   "Korean"
+  ],
+  "qid": "Q488169",
+  "runtime": 132
+ },
+ "Men in Black|1997": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Barry Sonnenfeld"
+  ],
+  "genres": [
+   "action film",
+   "buddy cop film",
+   "buddy film",
+   "comedy film",
+   "science fiction film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q51416",
+  "runtime": 94
+ },
+ "Metallica: Some Kind of Monster|2004": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Bruce Sinofsky",
+   "Joe Berlinger"
+  ],
+  "genres": [
+   "music documentary film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q1321023",
+  "runtime": 141
+ },
+ "Midsommar|2019": {
+  "countries": [
+   "Sweden",
+   "United States"
+  ],
+  "directors": [
+   "Ari Aster"
+  ],
+  "genres": [
+   "drama film",
+   "horror film",
+   "thriller film"
+  ],
+  "langs": [
+   "English",
+   "Swedish"
+  ],
+  "qid": "Q55907451",
+  "runtime": 147
+ },
+ "Million Dollar Baby|2004": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Clint Eastwood"
+  ],
+  "genres": [
+   "boxing film",
+   "buddy film",
+   "drama film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q184255",
+  "runtime": 132
+ },
+ "Miss Congeniality|2000": {
+  "countries": [
+   "Australia",
+   "United States"
+  ],
+  "directors": [
+   "Donald Petrie"
+  ],
+  "genres": [
+   "comedy film",
+   "crime film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q532372",
+  "runtime": 109
+ },
+ "Mission: Impossible – Dead Reckoning|2023": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Christopher McQuarrie"
+  ],
+  "genres": [
+   "action film",
+   "spy film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q61876370",
+  "runtime": 163
+ },
+ "Money Shot: The Pornhub Story|2023": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Suzanne Hillinger"
+  ],
+  "genres": [
+   "documentary film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q116912522",
+  "runtime": null
+ },
+ "Moneyball|2011": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Bennett Miller"
+  ],
+  "genres": [
+   "biographical film",
+   "drama film",
+   "sport film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q221820",
+  "runtime": 133
+ },
+ "Mr. Smith Goes to Washington|1939": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Frank Capra"
+  ],
+  "genres": [
+   "comedy film",
+   "drama film",
+   "political film"
+  ],
+  "langs": [
+   "American English"
+  ],
+  "qid": "Q866120",
+  "runtime": 129
+ },
+ "Mulholland Dr.|1999": null,
+ "Mulholland Drive|2001": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "David Lynch"
+  ],
+  "genres": [
+   "LGBTQ-related film",
+   "art film",
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "experimental film",
+   "fantasy film",
+   "horror film",
+   "independent film",
+   "mystery film",
+   "neo-noir",
+   "psychological drama film",
+   "psychological horror film",
+   "psychological thriller film",
+   "romance film",
+   "surrealist film",
+   "suspense film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q272608",
+  "runtime": 147
+ },
+ "My Girl|1991": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Howard Zieff"
+  ],
+  "genres": [
+   "coming-of-age film",
+   "drama film",
+   "romantic comedy film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q833299",
+  "runtime": 98
+ },
+ "M|1931": {
+  "countries": [
+   "Germany",
+   "Weimar Republic"
+  ],
+  "directors": [
+   "Fritz Lang"
+  ],
+  "genres": [
+   "drama film",
+   "film noir",
+   "thriller film"
+  ],
+  "langs": [
+   "German"
+  ],
+  "qid": "Q127021",
+  "runtime": 117
+ },
+ "Natural Born Killers|1994": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Oliver Stone"
+  ],
+  "genres": [
+   "action film",
+   "crime film",
+   "drama film",
+   "melodrama",
+   "mystery film",
+   "prison film",
+   "rape and revenge film",
+   "satire"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q748986",
+  "runtime": 119
+ },
+ "Navalny|2022": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Daniel Roher"
+  ],
+  "genres": [
+   "biographical film",
+   "documentary film"
+  ],
+  "langs": [
+   "English",
+   "Russian"
+  ],
+  "qid": "Q110550428",
+  "runtime": 98
+ },
+ "Night of the Living Dead|1968": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "George A. Romero"
+  ],
+  "genres": [
+   "Gothic film",
+   "drama film",
+   "exploitation film",
+   "gothic horror film",
+   "horror film",
+   "independent film",
+   "mystery film",
+   "science fiction film",
+   "science fiction horror film",
+   "splatter film",
+   "suspense film",
+   "thriller film",
+   "zombie film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q623051",
+  "runtime": 96
+ },
+ "Nightcrawler|2014": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Dan Gilroy"
+  ],
+  "genres": [
+   "drama film",
+   "neo-noir",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q15154975",
+  "runtime": 117
+ },
+ "Nirvana: Unplugged In New York|1993": null,
+ "No Half Measures: Creating the Final Season of Breaking Bad|2013": null,
+ "Oasis|2020": {
+  "countries": [
+   "Serbia"
+  ],
+  "directors": [
+   "Ivan Ikić"
+  ],
+  "genres": [],
+  "langs": [
+   "Serbian"
+  ],
+  "qid": "Q108672421",
+  "runtime": null
+ },
+ "Oldboy|2003": {
+  "countries": [
+   "Japan",
+   "South Korea"
+  ],
+  "directors": [
+   "Park Chan-wook"
+  ],
+  "genres": [
+   "action film",
+   "drama film",
+   "mystery film",
+   "thriller film"
+  ],
+  "langs": [
+   "Korean"
+  ],
+  "qid": "Q475693",
+  "runtime": 116
+ },
+ "Once Upon a Time... in Hollywood|2019": null,
+ "One Flew Over the Cuckoo's Nest|1975": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Miloš Forman"
+  ],
+  "genres": [
+   "comedy film",
+   "medical drama",
+   "prison film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q171669",
+  "runtime": 136
+ },
+ "Our Father|2022": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Lucie Jourdan"
+  ],
+  "genres": [
+   "crime film",
+   "documentary film"
+  ],
+  "langs": [],
+  "qid": "Q112131938",
+  "runtime": 97
+ },
+ "Parasite|2019": {
+  "countries": [
+   "South Korea"
+  ],
+  "directors": [
+   "Bong Joon-ho"
+  ],
+  "genres": [
+   "black comedy",
+   "comedy drama",
+   "thriller film"
+  ],
+  "langs": [
+   "Korean"
+  ],
+  "qid": "Q61448040",
+  "runtime": 132
+ },
+ "Pitch Perfect|2012": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Jason Moore"
+  ],
+  "genres": [
+   "LGBTQ-related film",
+   "female buddy film",
+   "musical film",
+   "romantic comedy film",
+   "teen film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q137584",
+  "runtime": 112
+ },
+ "Precious|2009": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Lee Daniels"
+  ],
+  "genres": [
+   "LGBTQ-related film",
+   "drama film",
+   "teen film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q269331",
+  "runtime": 110
+ },
+ "Predator|1987": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "John McTiernan"
+  ],
+  "genres": [
+   "action film",
+   "adventure film",
+   "horror film",
+   "monster film",
+   "science fiction action film",
+   "science fiction film",
+   "science fiction horror film",
+   "suspense film",
+   "thriller film"
+  ],
+  "langs": [
+   "English",
+   "Russian",
+   "Spanish"
+  ],
+  "qid": "Q200804",
+  "runtime": 107
+ },
+ "Pretty Woman|1990": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Garry Marshall"
+  ],
+  "genres": [
+   "romance film",
+   "romantic comedy film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q207954",
+  "runtime": 119
+ },
+ "Pretty in Pink|1986": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Howard Deutch"
+  ],
+  "genres": [
+   "coming-of-age film",
+   "romantic comedy film",
+   "teen film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q777564",
+  "runtime": 96
+ },
+ "Pride & Prejudice|2005": {
+  "countries": [
+   "France",
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Joe Wright"
+  ],
+  "genres": [
+   "drama film",
+   "romance film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q270385",
+  "runtime": 127
+ },
+ "Psycho|1960": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Alfred Hitchcock"
+  ],
+  "genres": [
+   "LGBTQ-related film",
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "film noir",
+   "horror film",
+   "independent film",
+   "mystery film",
+   "psychological drama film",
+   "psychological horror film",
+   "psychological thriller film",
+   "slasher film",
+   "suspense film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q163038",
+  "runtime": 109
+ },
+ "Pulp Fiction|1994": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Quentin Tarantino"
+  ],
+  "genres": [
+   "action film",
+   "action thriller",
+   "black comedy film",
+   "comedy drama",
+   "comedy film",
+   "crime comedy film",
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "gangster film",
+   "independent film",
+   "neo-noir",
+   "suspense film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q104123",
+  "runtime": 154
+ },
+ "Purple Noon|1960": {
+  "countries": [
+   "France",
+   "Italy"
+  ],
+  "directors": [
+   "René Clément"
+  ],
+  "genres": [
+   "crime film",
+   "drama film"
+  ],
+  "langs": [
+   "English",
+   "French",
+   "Italian"
+  ],
+  "qid": "Q919444",
+  "runtime": 115
+ },
+ "Q: Into the Storm|2021": null,
+ "Raging Bull|1980": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Martin Scorsese"
+  ],
+  "genres": [
+   "action film",
+   "biographical film",
+   "boxing film",
+   "drama film",
+   "historical drama film",
+   "historical film",
+   "neo-noir",
+   "period drama film",
+   "sport film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q220780",
+  "runtime": 129
+ },
+ "Raiders of the Lost Ark|1981": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Steven Spielberg"
+  ],
+  "genres": [
+   "action film",
+   "treasure hunt film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q174284",
+  "runtime": 115
+ },
+ "Rambo: First Blood Part II|1985": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "George P. Cosmatos"
+  ],
+  "genres": [
+   "action film",
+   "drama film",
+   "thriller film"
+  ],
+  "langs": [
+   "English",
+   "Vietnamese"
+  ],
+  "qid": "Q319783",
+  "runtime": 96
+ },
+ "Rambo|2008": {
+  "countries": [
+   "Germany",
+   "United States"
+  ],
+  "directors": [
+   "Sylvester Stallone"
+  ],
+  "genres": [
+   "action film",
+   "action thriller",
+   "drama film",
+   "independent film",
+   "splatter film",
+   "war film"
+  ],
+  "langs": [
+   "English",
+   "Vietnamese"
+  ],
+  "qid": "Q159870",
+  "runtime": 90
+ },
+ "Ratatouille|2007": {
+  "countries": [
+   "France",
+   "Japan",
+   "United States"
+  ],
+  "directors": [
+   "Brad Bird",
+   "Jan Pinkava"
+  ],
+  "genres": [
+   "buddy film",
+   "comedy drama",
+   "coming-of-age film",
+   "flashback film"
+  ],
+  "langs": [
+   "English",
+   "French"
+  ],
+  "qid": "Q170035",
+  "runtime": 110
+ },
+ "Rear Window|1954": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Alfred Hitchcock"
+  ],
+  "genres": [
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "detective film",
+   "drama film",
+   "mystery film",
+   "psychological drama film",
+   "psychological thriller film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q34414",
+  "runtime": 112
+ },
+ "Remember the Titans|2000": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Boaz Yakin"
+  ],
+  "genres": [
+   "American football film",
+   "biographical film",
+   "drama film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q117696",
+  "runtime": 113
+ },
+ "Reservoir Dogs|1992": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Quentin Tarantino"
+  ],
+  "genres": [
+   "action film",
+   "adventure film",
+   "black comedy film",
+   "comedy drama",
+   "crime comedy film",
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "flashback film",
+   "gangster film",
+   "heist film",
+   "independent film",
+   "mystery film",
+   "neo-noir",
+   "psychological drama film",
+   "psychological thriller film",
+   "suspense film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q72962",
+  "runtime": 99
+ },
+ "Rocky III|1982": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Sylvester Stallone"
+  ],
+  "genres": [
+   "action film",
+   "boxing film",
+   "drama film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q241504",
+  "runtime": 99
+ },
+ "Rocky II|1979": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Sylvester Stallone"
+  ],
+  "genres": [
+   "action film",
+   "boxing film",
+   "drama film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q478366",
+  "runtime": 119
+ },
+ "Rocky|1976": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "John G. Avildsen"
+  ],
+  "genres": [
+   "action film",
+   "boxing film",
+   "drama film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q188652",
+  "runtime": 119
+ },
+ "Roma|2018": {
+  "countries": [
+   "Mexico",
+   "United States"
+  ],
+  "directors": [
+   "Alfonso Cuarón"
+  ],
+  "genres": [
+   "drama film"
+  ],
+  "langs": [
+   "Mixtec",
+   "Spanish"
+  ],
+  "qid": "Q27959455",
+  "runtime": 135
+ },
+ "Rosemary's Baby|1968": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Roman Polanski"
+  ],
+  "genres": [
+   "Gothic film",
+   "drama film",
+   "gothic horror film",
+   "horror film",
+   "psycho-biddy",
+   "psychological drama film",
+   "psychological horror film",
+   "psychological thriller film",
+   "religious horror",
+   "satanic film",
+   "supernatural film",
+   "supernatural horror film",
+   "suspense film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q607179",
+  "runtime": 137
+ },
+ "Saturday Night Fever|1977": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "John Badham"
+  ],
+  "genres": [
+   "coming-of-age film",
+   "drama film",
+   "music-themed film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q47654",
+  "runtime": 118
+ },
+ "Scarface|1983": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Brian De Palma"
+  ],
+  "genres": [
+   "action film",
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "epic film",
+   "gangster film",
+   "neo-noir",
+   "police procedural film",
+   "suspense film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q47075",
+  "runtime": 170
+ },
+ "Schindler's List|1993": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Steven Spielberg"
+  ],
+  "genres": [
+   "anti-war film",
+   "biographical film",
+   "drama film",
+   "epic film",
+   "historical drama film",
+   "historical film",
+   "psychological drama film",
+   "war drama",
+   "war film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q483941",
+  "runtime": 195
+ },
+ "Scream|1996": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Wes Craven"
+  ],
+  "genres": [
+   "comedy film",
+   "horror film",
+   "mystery film",
+   "slasher film",
+   "teen film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q27411",
+  "runtime": 111
+ },
+ "Serpico|1973": {
+  "countries": [
+   "Italy",
+   "United States"
+  ],
+  "directors": [
+   "Sidney Lumet"
+  ],
+  "genres": [
+   "action film",
+   "biographical film",
+   "crime film",
+   "drama film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q657079",
+  "runtime": 131
+ },
+ "She's the Man|2006": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Andy Fickman"
+  ],
+  "genres": [
+   "LGBTQ-related film",
+   "association football film",
+   "romantic comedy film",
+   "teen film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q72925",
+  "runtime": 102
+ },
+ "Showgirls|1995": {
+  "countries": [
+   "France",
+   "United States"
+  ],
+  "directors": [
+   "Paul Verhoeven"
+  ],
+  "genres": [
+   "LGBTQ-related film",
+   "drama film",
+   "erotic film",
+   "musical film",
+   "sexploitation film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q532264",
+  "runtime": 131
+ },
+ "Shrek 2|2004": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Andrew Adamson",
+   "Conrad Vernon",
+   "Kelly Asbury"
+  ],
+  "genres": [
+   "action film",
+   "adventure film",
+   "cinematic fairy tale",
+   "comedy film",
+   "family film",
+   "fantasy comedy",
+   "fantasy film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q485983",
+  "runtime": 93
+ },
+ "Shrek|2001": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Andrew Adamson",
+   "Vicky Jenson"
+  ],
+  "genres": [
+   "adventure film",
+   "buddy film",
+   "cinematic fairy tale",
+   "fantasy comedy",
+   "fantasy film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q483815",
+  "runtime": 90
+ },
+ "Shutter Island|2010": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Martin Scorsese"
+  ],
+  "genres": [
+   "action film",
+   "adventure film",
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "horror film",
+   "mystery film",
+   "neo-noir",
+   "psychological drama film",
+   "psychological horror film",
+   "psychological thriller film",
+   "suspense film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q210364",
+  "runtime": 138
+ },
+ "Sixteen Candles|1984": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "John Hughes"
+  ],
+  "genres": [
+   "coming-of-age film",
+   "romantic comedy film",
+   "teen film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q572616",
+  "runtime": 93
+ },
+ "Snatch|2000": {
+  "countries": [
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Guy Ritchie"
+  ],
+  "genres": [
+   "boxing film",
+   "crime comedy film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q335160",
+  "runtime": 104
+ },
+ "Sound of Metal|2019": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Darius Marder"
+  ],
+  "genres": [
+   "drama film"
+  ],
+  "langs": [
+   "American Sign Language",
+   "English",
+   "French"
+  ],
+  "qid": "Q65158549",
+  "runtime": 120
+ },
+ "South Park: Bigger, Longer & Uncut|1999": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Trey Parker"
+  ],
+  "genres": [
+   "animated film with LGBT character(s)",
+   "comedy film",
+   "musical film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q656118",
+  "runtime": 78
+ },
+ "Spartacus|1960": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Stanley Kubrick"
+  ],
+  "genres": [
+   "action film",
+   "biographical film",
+   "drama film",
+   "epic film",
+   "historical drama film",
+   "historical film",
+   "romance film",
+   "sword-and-sandal film",
+   "war film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q108297",
+  "runtime": 198
+ },
+ "Spirited Away|2001": null,
+ "Spotlight|2015": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Tom McCarthy"
+  ],
+  "genres": [
+   "biographical film",
+   "drama film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q18154496",
+  "runtime": 128
+ },
+ "Spring Breakers|2012": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Harmony Korine"
+  ],
+  "genres": [
+   "comedy film",
+   "crime film",
+   "drama film",
+   "girls with guns",
+   "neo-noir"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q1781285",
+  "runtime": 94
+ },
+ "Straight Outta Compton|2015": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "F. Gary Gray"
+  ],
+  "genres": [
+   "biographical film",
+   "crime film",
+   "drama film",
+   "hood film",
+   "musical film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q18154625",
+  "runtime": 147
+ },
+ "Struggle: The Life and Lost Art of Szukalski|2018": {
+  "countries": [
+   "Poland",
+   "United States"
+  ],
+  "directors": [
+   "Ireneusz Dobrowolski"
+  ],
+  "genres": [
+   "documentary film"
+  ],
+  "langs": [],
+  "qid": "Q60159382",
+  "runtime": 115
+ },
+ "Superbad|2007": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Greg Mottola"
+  ],
+  "genres": [
+   "comedy film",
+   "coming-of-age film",
+   "high school film",
+   "sex comedy",
+   "teen film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q679611",
+  "runtime": 114
+ },
+ "Supersonic|2016": {
+  "countries": [
+   "United Kingdom"
+  ],
+  "directors": [
+   "Mat Whitecross"
+  ],
+  "genres": [
+   "documentary film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q27644140",
+  "runtime": 122
+ },
+ "Suspiria|1977": {
+  "countries": [
+   "Italy"
+  ],
+  "directors": [
+   "Dario Argento"
+  ],
+  "genres": [
+   "Gothic film",
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "experimental film",
+   "exploitation film",
+   "gothic horror film",
+   "horror film",
+   "independent film",
+   "mystery film",
+   "supernatural film",
+   "supernatural horror film",
+   "suspense film",
+   "thriller film"
+  ],
+  "langs": [
+   "Italian"
+  ],
+  "qid": "Q546900",
+  "runtime": 94
+ },
+ "Tabloid|2010": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Errol Morris"
+  ],
+  "genres": [
+   "documentary film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q3513517",
+  "runtime": 87
+ },
+ "Terminator 2: Judgment Day|1991": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "James Cameron"
+  ],
+  "genres": [
+   "action film",
+   "adventure film",
+   "black comedy film",
+   "chase film",
+   "comedy film",
+   "cyberpunk",
+   "drama film",
+   "dystopian film",
+   "girls with guns",
+   "post-apocalyptic film",
+   "science fiction action film",
+   "science fiction film",
+   "suspense film",
+   "techno-thriller",
+   "thriller film",
+   "time-travel film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q170564",
+  "runtime": 137
+ },
+ "The Apartment|1960": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Billy Wilder"
+  ],
+  "genres": [
+   "Christmas film",
+   "drama film",
+   "romantic comedy film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q270510",
+  "runtime": 125
+ },
+ "The Big Short|2015": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Adam McKay"
+  ],
+  "genres": [
+   "biographical film",
+   "comedy drama",
+   "crime film",
+   "drama film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q19850715",
+  "runtime": 130
+ },
+ "The Blind Side|2009": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "John Lee Hancock"
+  ],
+  "genres": [
+   "American football film",
+   "biographical film",
+   "comedy drama",
+   "drama film",
+   "white savior film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q206497",
+  "runtime": 128
+ },
+ "The Bling Ring|2013": {
+  "countries": [
+   "France",
+   "Germany",
+   "Japan",
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Sofia Coppola"
+  ],
+  "genres": [
+   "comedy film",
+   "crime film",
+   "detective film",
+   "drama film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q3077738",
+  "runtime": 90
+ },
+ "The Boondock Saints|1999": {
+  "countries": [
+   "Canada",
+   "United States"
+  ],
+  "directors": [
+   "Troy Duffy"
+  ],
+  "genres": [
+   "LGBTQ-related film",
+   "action film",
+   "buddy film",
+   "crime thriller film",
+   "drama film",
+   "vigilante film"
+  ],
+  "langs": [
+   "English",
+   "French",
+   "German",
+   "Italian",
+   "Spanish"
+  ],
+  "qid": "Q509799",
+  "runtime": 104
+ },
+ "The Breakfast Club|1985": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "John Hughes"
+  ],
+  "genres": [
+   "comedy drama",
+   "coming-of-age film",
+   "drama film",
+   "teen film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q499152",
+  "runtime": 95
+ },
+ "The Conformist|1970": {
+  "countries": [
+   "France",
+   "Germany",
+   "Italy"
+  ],
+  "directors": [
+   "Bernardo Bertolucci"
+  ],
+  "genres": [
+   "LGBTQ-related film",
+   "drama film",
+   "neo-noir"
+  ],
+  "langs": [
+   "Italian"
+  ],
+  "qid": "Q1198812",
+  "runtime": 111
+ },
+ "The Curious Case of Benjamin Button|2008": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "David Fincher"
+  ],
+  "genres": [
+   "drama film",
+   "fantasy film",
+   "romance film",
+   "speculative fiction film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q183239",
+  "runtime": 166
+ },
+ "The Dark Knight|2008": {
+  "countries": [
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Christopher Nolan"
+  ],
+  "genres": [
+   "action film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "neo-noir",
+   "superhero film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q163872",
+  "runtime": 155
+ },
+ "The Decline of Western Civilization Part II: The Metal Years|1988": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Penelope Spheeris"
+  ],
+  "genres": [
+   "music documentary film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q1133535",
+  "runtime": 93
+ },
+ "The Decline of Western Civilization|1981": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Penelope Spheeris"
+  ],
+  "genres": [
+   "music documentary film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q2335241",
+  "runtime": 100
+ },
+ "The Departed|2006": {
+  "countries": [
+   "Hong Kong",
+   "United States"
+  ],
+  "directors": [
+   "Martin Scorsese"
+  ],
+  "genres": [
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "epic film",
+   "gangster film",
+   "mystery film",
+   "neo-noir",
+   "suspense film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q172975",
+  "runtime": 151
+ },
+ "The Dictator|2012": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Larry Charles"
+  ],
+  "genres": [
+   "comedy film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q464964",
+  "runtime": 83
+ },
+ "The Disaster Artist|2017": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "James Franco"
+  ],
+  "genres": [
+   "biographical film",
+   "comedy drama",
+   "drama film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q22078002",
+  "runtime": 105
+ },
+ "The Exorcist|1973": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "William Friedkin"
+  ],
+  "genres": [
+   "drama film",
+   "horror film",
+   "mystery film",
+   "satanic film",
+   "supernatural horror film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q274167",
+  "runtime": 122
+ },
+ "The Fault in Our Stars|2014": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Josh Boone"
+  ],
+  "genres": [
+   "comedy film",
+   "drama film",
+   "romance film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q14704171",
+  "runtime": 126
+ },
+ "The Fox and the Hound|1981": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Art Stevens",
+   "Richard Rich",
+   "Ted Berman"
+  ],
+  "genres": [
+   "buddy film",
+   "comedy drama",
+   "coming-of-age film",
+   "drama film",
+   "family film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q40302",
+  "runtime": 83
+ },
+ "The Girl with the Dragon Tattoo|2011": {
+  "countries": [
+   "Sweden",
+   "United States"
+  ],
+  "directors": [
+   "David Fincher"
+  ],
+  "genres": [
+   "LGBTQ-related film",
+   "crime thriller film",
+   "drama film",
+   "horror film",
+   "mystery film",
+   "rape and revenge film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q474093",
+  "runtime": 158
+ },
+ "The Godfather Part III|1990": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Francis Ford Coppola"
+  ],
+  "genres": [
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "epic film",
+   "gangster film",
+   "mystery film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q202326",
+  "runtime": 162
+ },
+ "The Godfather Part II|1974": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Francis Ford Coppola"
+  ],
+  "genres": [
+   "action film",
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "epic film",
+   "flashback film",
+   "gangster film",
+   "historical drama film",
+   "historical film",
+   "mystery film",
+   "police procedural film",
+   "suspense film",
+   "thriller film"
+  ],
+  "langs": [
+   "English",
+   "Sicilian"
+  ],
+  "qid": "Q184768",
+  "runtime": 202
+ },
+ "The Godfather|1972": {
+  "countries": [
+   "Italy",
+   "United States"
+  ],
+  "directors": [
+   "Francis Ford Coppola"
+  ],
+  "genres": [
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "epic film",
+   "gangster film",
+   "historical drama film",
+   "historical film",
+   "police procedural film",
+   "suspense film",
+   "thriller film"
+  ],
+  "langs": [
+   "English",
+   "Italian"
+  ],
+  "qid": "Q47703",
+  "runtime": 175
+ },
+ "The Good, the Bad and the Ugly|1966": {
+  "countries": [
+   "Germany",
+   "Italy",
+   "Spain"
+  ],
+  "directors": [
+   "Sergio Leone"
+  ],
+  "genres": [
+   "Spaghetti Western",
+   "Western film",
+   "action film",
+   "drama film",
+   "epic film",
+   "treasure hunt film",
+   "war film"
+  ],
+  "langs": [
+   "Italian"
+  ],
+  "qid": "Q41483",
+  "runtime": 174
+ },
+ "The Great Gatsby|2013": {
+  "countries": [
+   "Australia",
+   "United States"
+  ],
+  "directors": [
+   "Baz Luhrmann"
+  ],
+  "genres": [
+   "drama film",
+   "historical film",
+   "romance film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q892735",
+  "runtime": 142
+ },
+ "The Handmaiden|2016": {
+  "countries": [
+   "South Korea"
+  ],
+  "directors": [
+   "Park Chan-wook"
+  ],
+  "genres": [
+   "LGBTQ-related film",
+   "drama film",
+   "erotic thriller",
+   "romance film"
+  ],
+  "langs": [
+   "Japanese",
+   "Korean"
+  ],
+  "qid": "Q20444585",
+  "runtime": 168
+ },
+ "The Hangover|2009": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Todd Phillips"
+  ],
+  "genres": [
+   "comedy film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q219315",
+  "runtime": 100
+ },
+ "The Hatchet Wielding Hitchhiker|2023": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [],
+  "genres": [
+   "documentary film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q136543110",
+  "runtime": 87
+ },
+ "The Help|2011": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Tate Taylor"
+  ],
+  "genres": [
+   "comedy drama",
+   "drama film",
+   "female buddy film",
+   "white savior film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q204374",
+  "runtime": 146
+ },
+ "The Hunger Games: Catching Fire|2013": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Francis Lawrence"
+  ],
+  "genres": [
+   "action film",
+   "adventure film",
+   "drama film",
+   "dystopian film",
+   "science fiction film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q574583",
+  "runtime": 146
+ },
+ "The Hunger Games|2012": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Gary Ross"
+  ],
+  "genres": [
+   "action film",
+   "adventure film",
+   "drama film",
+   "dystopian film",
+   "fantasy film",
+   "post-apocalyptic film",
+   "psychological thriller film",
+   "science fiction film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q212965",
+  "runtime": 142
+ },
+ "The Incredibles|2004": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Brad Bird"
+  ],
+  "genres": [
+   "action film",
+   "comedy film",
+   "family film",
+   "superhero film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q213326",
+  "runtime": 111
+ },
+ "The Interview|2014": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Evan Goldberg",
+   "Seth Rogen"
+  ],
+  "genres": [
+   "action film",
+   "adventure film",
+   "comedy film"
+  ],
+  "langs": [
+   "English",
+   "Japanese",
+   "Korean"
+  ],
+  "qid": "Q15524911",
+  "runtime": 112
+ },
+ "The Intouchables|2011": {
+  "countries": [
+   "France"
+  ],
+  "directors": [
+   "Olivier Nakache",
+   "Éric Toledano"
+  ],
+  "genres": [
+   "biographical film",
+   "comedy film",
+   "drama film"
+  ],
+  "langs": [
+   "French"
+  ],
+  "qid": "Q595",
+  "runtime": 112
+ },
+ "The Irishman|2019": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Martin Scorsese"
+  ],
+  "genres": [
+   "biographical film",
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "epic film",
+   "gangster film",
+   "historical drama film",
+   "historical film",
+   "period drama film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q29057443",
+  "runtime": 209
+ },
+ "The King's Speech|2010": {
+  "countries": [
+   "United Kingdom"
+  ],
+  "directors": [
+   "Tom Hooper"
+  ],
+  "genres": [
+   "biographical film",
+   "drama film",
+   "historical film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q160060",
+  "runtime": 118
+ },
+ "The Leopard|1963": {
+  "countries": [
+   "France",
+   "Italy"
+  ],
+  "directors": [
+   "Luchino Visconti"
+  ],
+  "genres": [
+   "drama film"
+  ],
+  "langs": [
+   "French",
+   "German",
+   "Italian",
+   "Latin"
+  ],
+  "qid": "Q596623",
+  "runtime": 183
+ },
+ "The Lion King|1994": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Rob Minkoff",
+   "Roger Allers"
+  ],
+  "genres": [
+   "adventure film",
+   "drama film",
+   "family film",
+   "musical film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q36479",
+  "runtime": 88
+ },
+ "The Little Mermaid|1989": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "John Musker",
+   "Ron Clements"
+  ],
+  "genres": [
+   "children's film",
+   "cinematic fairy tale",
+   "fantasy film",
+   "melodrama",
+   "musical film",
+   "romance film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q190135",
+  "runtime": 83
+ },
+ "The Lost City of Z|2016": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "James Gray"
+  ],
+  "genres": [
+   "action film",
+   "adventure film",
+   "biographical film",
+   "drama film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q20814623",
+  "runtime": 140
+ },
+ "The Matrix|1999": {
+  "countries": [
+   "Australia",
+   "United States"
+  ],
+  "directors": [
+   "Lana Wachowski",
+   "Lilly Wachowski"
+  ],
+  "genres": [
+   "action film",
+   "action thriller",
+   "cyberpunk",
+   "dystopian film",
+   "film noir",
+   "post-apocalyptic film",
+   "science fiction film",
+   "superhero film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q83495",
+  "runtime": 136
+ },
+ "The Most Hated Man on the Internet|2022": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "James McGibney"
+  ],
+  "genres": [
+   "documentary film",
+   "documentary television film",
+   "true crime"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q113448338",
+  "runtime": null
+ },
+ "The Nightmare Before Christmas|1993": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Henry Selick"
+  ],
+  "genres": [
+   "Christmas film",
+   "comedy film",
+   "dark fantasy",
+   "fantasy film",
+   "monster film",
+   "musical film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q322328",
+  "runtime": 73
+ },
+ "The Notebook|2004": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Nick Cassavetes"
+  ],
+  "genres": [
+   "coming-of-age film",
+   "drama film",
+   "romance film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q223374",
+  "runtime": 123
+ },
+ "The Parent Trap|1998": {
+  "countries": [
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Nancy Meyers"
+  ],
+  "genres": [
+   "comedy drama",
+   "comedy of remarriage",
+   "family film",
+   "romantic comedy film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q729782",
+  "runtime": 127
+ },
+ "The Prestige|2006": {
+  "countries": [
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Christopher Nolan"
+  ],
+  "genres": [
+   "drama film",
+   "fantasy film",
+   "magic realist film",
+   "mystery film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q46551",
+  "runtime": 125
+ },
+ "The Prince of Egypt|1998": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Brenda Chapman",
+   "Simon Wells",
+   "Steve Hickner"
+  ],
+  "genres": [
+   "adventure film",
+   "coming-of-age film",
+   "drama film",
+   "musical film",
+   "romance film",
+   "sword-and-sandal film"
+  ],
+  "langs": [
+   "English",
+   "Hebrew"
+  ],
+  "qid": "Q245227",
+  "runtime": 99
+ },
+ "The Princess Bride|1987": {
+  "countries": [
+   "Australia",
+   "United States"
+  ],
+  "directors": [
+   "Rob Reiner"
+  ],
+  "genres": [
+   "cinematic fairy tale",
+   "fantasy film",
+   "pirate film",
+   "romantic comedy film",
+   "swashbuckler film",
+   "sword and sorcery film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q506418",
+  "runtime": 97
+ },
+ "The Princess Diaries|2001": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Garry Marshall"
+  ],
+  "genres": [
+   "children's film",
+   "comedy drama",
+   "comedy film",
+   "coming-of-age fiction",
+   "romantic comedy",
+   "teen film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q1046295",
+  "runtime": 115
+ },
+ "The Proposal|2009": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Anne Fletcher"
+  ],
+  "genres": [
+   "comedy film",
+   "romantic comedy film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q108586",
+  "runtime": 107
+ },
+ "The Search for Instagram's Worst Con Artist|2023": null,
+ "The Shawshank Redemption|1994": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Frank Darabont"
+  ],
+  "genres": [
+   "buddy film",
+   "crime film",
+   "drama film",
+   "prison film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q172241",
+  "runtime": 142
+ },
+ "The Shining|1980": {
+  "countries": [
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Stanley Kubrick"
+  ],
+  "genres": [
+   "drama film",
+   "ghost film",
+   "horror film",
+   "mystery film",
+   "psychological drama film",
+   "psychological horror film",
+   "psychological thriller film",
+   "supernatural horror film",
+   "suspense film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q186341",
+  "runtime": 144
+ },
+ "The Silence of the Lambs|1991": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Jonathan Demme"
+  ],
+  "genres": [
+   "LGBTQ-related film",
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "horror film",
+   "police procedural film",
+   "psychological drama film",
+   "psychological horror film",
+   "psychological thriller film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q133654",
+  "runtime": 118
+ },
+ "The Sixth Sense|1999": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "M. Night Shyamalan"
+  ],
+  "genres": [
+   "drama film",
+   "ghost film",
+   "horror film",
+   "mystery film",
+   "psychological drama film",
+   "psychological horror film",
+   "psychological thriller film",
+   "suspense film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q183063",
+  "runtime": 107
+ },
+ "The Social Dilemma|2020": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Jeff Orlowski"
+  ],
+  "genres": [
+   "documentary film",
+   "drama film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q99191029",
+  "runtime": 94
+ },
+ "The Social Network|2010": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "David Fincher"
+  ],
+  "genres": [
+   "biographical film",
+   "drama film",
+   "trial film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q185888",
+  "runtime": 121
+ },
+ "The Staircase|2004": null,
+ "The Sting|1973": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "George Roy Hill"
+  ],
+  "genres": [
+   "buddy film",
+   "comedy film",
+   "drama film",
+   "heist film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q62665",
+  "runtime": 129
+ },
+ "The Stranger|2022": {
+  "countries": [
+   "Australia"
+  ],
+  "directors": [
+   "Thomas M. Wright"
+  ],
+  "genres": [
+   "crime film",
+   "drama film",
+   "thriller film"
+  ],
+  "langs": [],
+  "qid": "Q104903195",
+  "runtime": 117
+ },
+ "The Swimming Pool|1969": {
+  "countries": [
+   "France",
+   "Italy"
+  ],
+  "directors": [
+   "Jacques Deray"
+  ],
+  "genres": [
+   "crime film",
+   "drama film"
+  ],
+  "langs": [
+   "French"
+  ],
+  "qid": "Q210182",
+  "runtime": 110
+ },
+ "The Third Man|1949": {
+  "countries": [
+   "United Kingdom"
+  ],
+  "directors": [
+   "Carol Reed"
+  ],
+  "genres": [
+   "adventure film",
+   "drama film",
+   "film noir",
+   "mystery film",
+   "thriller film"
+  ],
+  "langs": [
+   "English",
+   "German"
+  ],
+  "qid": "Q271830",
+  "runtime": 104
+ },
+ "The Tinder Swindler|2022": {
+  "countries": [
+   "United Kingdom"
+  ],
+  "directors": [
+   "Felicity Morris"
+  ],
+  "genres": [
+   "documentary film",
+   "true crime"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q110795287",
+  "runtime": 114
+ },
+ "The Usual Suspects|1995": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Bryan Singer"
+  ],
+  "genres": [
+   "action film",
+   "crime drama film",
+   "crime thriller film",
+   "detective film",
+   "drama film",
+   "flashback film",
+   "gangster film",
+   "heist film",
+   "mystery film",
+   "neo-noir",
+   "suspense film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q132351",
+  "runtime": 106
+ },
+ "The Virgin Suicides|1999": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Sofia Coppola"
+  ],
+  "genres": [
+   "coming-of-age film",
+   "drama film",
+   "teen film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q1423971",
+  "runtime": 97
+ },
+ "The Wizard of Oz|1939": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "King Vidor",
+   "Victor Fleming"
+  ],
+  "genres": [
+   "adventure film",
+   "cinematic fairy tale",
+   "drama film",
+   "family film",
+   "fantasy film",
+   "musical film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q193695",
+  "runtime": 98
+ },
+ "The Wolf of Wall Street|2013": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Martin Scorsese"
+  ],
+  "genres": [
+   "biographical film",
+   "black comedy film",
+   "comedy drama",
+   "comedy film",
+   "crime drama film",
+   "crime film",
+   "drama film",
+   "epic film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q1392744",
+  "runtime": 180
+ },
+ "There Will Be Blood|2007": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Paul Thomas Anderson"
+  ],
+  "genres": [
+   "Western film",
+   "drama film",
+   "epic film",
+   "historical drama film",
+   "historical film",
+   "independent film",
+   "period drama film",
+   "revisionist Western",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q244315",
+  "runtime": 158
+ },
+ "This Is Spinal Tap|1984": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Rob Reiner"
+  ],
+  "genres": [
+   "comedy film",
+   "mockumentary",
+   "musical film",
+   "parody film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q7810384",
+  "runtime": 82
+ },
+ "Three Billboards Outside Ebbing, Missouri|2017": {
+  "countries": [
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Martin McDonagh"
+  ],
+  "genres": [
+   "black comedy film",
+   "crime film",
+   "drama film",
+   "mystery film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q24053277",
+  "runtime": 115
+ },
+ "Tiger King|2020": null,
+ "Titanic|1997": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "James Cameron"
+  ],
+  "genres": [
+   "disaster film",
+   "drama film",
+   "epic film",
+   "flashback film",
+   "historical film",
+   "melodrama",
+   "romance film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q44578",
+  "runtime": 194
+ },
+ "To Catch a Thief|1955": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Alfred Hitchcock"
+  ],
+  "genres": [
+   "comedy film",
+   "crime film",
+   "crime thriller film",
+   "mystery film",
+   "romantic comedy film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q331017",
+  "runtime": 106
+ },
+ "Top Gun|1986": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Tony Scott"
+  ],
+  "genres": [
+   "action film",
+   "drama film",
+   "melodrama",
+   "romance film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q110138",
+  "runtime": 109
+ },
+ "Total Recall|1990": {
+  "countries": [
+   "Mexico",
+   "United States"
+  ],
+  "directors": [
+   "Paul Verhoeven"
+  ],
+  "genres": [
+   "action film",
+   "adventure film",
+   "cyberpunk",
+   "dystopian film",
+   "science fiction film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q222018",
+  "runtime": 113
+ },
+ "Touch of Evil|1958": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Orson Welles"
+  ],
+  "genres": [
+   "crime film",
+   "drama film",
+   "film noir"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q778161",
+  "runtime": 93
+ },
+ "Toy Story 3|2010": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Lee Unkrich"
+  ],
+  "genres": [
+   "buddy film",
+   "comedy drama",
+   "comedy film",
+   "flashback film"
+  ],
+  "langs": [
+   "English",
+   "Spanish"
+  ],
+  "qid": "Q187278",
+  "runtime": 102
+ },
+ "Toy Story|1995": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "John Lasseter"
+  ],
+  "genres": [
+   "adventure film",
+   "buddy film",
+   "comedy film",
+   "fantasy film"
+  ],
+  "langs": [
+   "English",
+   "Spanish"
+  ],
+  "qid": "Q171048",
+  "runtime": 80
+ },
+ "Trading Places|1983": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "John Landis"
+  ],
+  "genres": [
+   "Christmas film",
+   "comedy film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q504151",
+  "runtime": 116
+ },
+ "Trainwreck: Poop Cruise|2025": null,
+ "Trainwreck: The Astroworld Tragedy|2025": null,
+ "Travis Scott: Look Mom I Can Fly|2019": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Isaac Yowman",
+   "White Trash Tyler"
+  ],
+  "genres": [
+   "documentary film",
+   "musical film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q66764392",
+  "runtime": 85
+ },
+ "Twin Peaks: Fire Walk with Me|1992": {
+  "countries": [
+   "France",
+   "United States"
+  ],
+  "directors": [
+   "David Lynch"
+  ],
+  "genres": [
+   "crime drama film",
+   "crime film",
+   "crime thriller film",
+   "drama film",
+   "experimental film",
+   "fantasy film",
+   "horror film",
+   "mystery film",
+   "neo-noir",
+   "psychological drama film",
+   "psychological horror film",
+   "psychological thriller film",
+   "surrealist film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q1140578",
+  "runtime": 135
+ },
+ "Twin Peaks: The Missing Pieces|2014": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "David Lynch"
+  ],
+  "genres": [
+   "mystery film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q32067391",
+  "runtime": 91
+ },
+ "Uncut Gems|2019": {
+  "countries": [
+   "Sweden",
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Benny Safdie",
+   "Josh Safdie"
+  ],
+  "genres": [
+   "comedy drama",
+   "crime film",
+   "drama film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q56312570",
+  "runtime": 135
+ },
+ "Up|2009": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Bob Peterson",
+   "Pete Docter"
+  ],
+  "genres": [
+   "adventure film",
+   "comedy film",
+   "fantasy film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q174811",
+  "runtime": 96
+ },
+ "Vertigo|1958": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Alfred Hitchcock"
+  ],
+  "genres": [
+   "drama film",
+   "melodrama",
+   "mystery film",
+   "psychological drama film",
+   "psychological thriller film",
+   "romance film",
+   "thriller film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q202548",
+  "runtime": 128
+ },
+ "Vice|2018": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Adam McKay"
+  ],
+  "genres": [
+   "LGBTQ-related film",
+   "biographical film",
+   "comedy drama",
+   "drama film",
+   "political film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q39075006",
+  "runtime": 132
+ },
+ "Voyeur|2017": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Josh Koury",
+   "Myles Kane"
+  ],
+  "genres": [
+   "documentary film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q47345385",
+  "runtime": 95
+ },
+ "Wall Street|1987": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Oliver Stone"
+  ],
+  "genres": [
+   "crime film",
+   "drama film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q332348",
+  "runtime": 122
+ },
+ "Weiner|2016": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Elyse Steinberg",
+   "Josh Kriegman"
+  ],
+  "genres": [
+   "documentary film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q25136748",
+  "runtime": 96
+ },
+ "When Harry Met Sally...|1989": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Rob Reiner"
+  ],
+  "genres": [
+   "Christmas film",
+   "comedy film",
+   "romantic comedy"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q471169",
+  "runtime": 90
+ },
+ "Whiplash|2014": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Damien Chazelle"
+  ],
+  "genres": [
+   "drama film",
+   "musical film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q15648198",
+  "runtime": 106
+ },
+ "Willy Wonka & the Chocolate Factory|1971": {
+  "countries": [
+   "United Kingdom",
+   "United States"
+  ],
+  "directors": [
+   "Mel Stuart"
+  ],
+  "genres": [
+   "children's film",
+   "drama film",
+   "family film",
+   "fantasy film",
+   "musical film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q936327",
+  "runtime": 100
+ },
+ "Woodstock 99: Peace, Love, and Rage|2021": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Garret Price"
+  ],
+  "genres": [
+   "documentary film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q107618695",
+  "runtime": null
+ },
+ "Wormwood|2017": null,
+ "You Can See Everything|2026": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Lance Oppenheim",
+   "Nathan Fielder"
+  ],
+  "genres": [
+   "documentary film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q141336617",
+  "runtime": 174
+ },
+ "Zodiac|2007": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "David Fincher"
+  ],
+  "genres": [
+   "crime thriller film",
+   "docudrama",
+   "drama film",
+   "mystery film",
+   "police procedural film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q218172",
+  "runtime": 157
+ },
+ "Zombieland|2009": {
+  "countries": [
+   "United States"
+  ],
+  "directors": [
+   "Ruben Fleischer"
+  ],
+  "genres": [
+   "comedy horror",
+   "horror film",
+   "post-apocalyptic film",
+   "zombie comedy",
+   "zombie film"
+  ],
+  "langs": [
+   "English"
+  ],
+  "qid": "Q219810",
+  "runtime": 88
+ }
+}

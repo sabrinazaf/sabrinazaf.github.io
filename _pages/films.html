@@ -1,0 +1,105 @@
+---
+layout: page
+title: films
+permalink: /films/
+description: Every film I've rated on Letterboxd, and an honest attempt to work out what my taste is made of.
+nav: true
+nav_order: 3.5
+---
+<link rel="stylesheet" href="{{ '/assets/eats/eats.css' | relative_url | bust_file_cache }}">
+<link rel="stylesheet" href="{{ '/assets/films/films.css' | relative_url | bust_file_cache }}">
+
+<div id="films-root" class="eats films" data-src="{{ '/assets/json/films.json' | relative_url | bust_file_cache }}">
+  <noscript><p class="eats-fallback">This page draws its charts with JavaScript. Turn it on to see them.</p></noscript>
+
+  <div id="films-stats" class="eats-stats" aria-label="At a glance"></div>
+  <p id="films-hours-note" class="eats-note" style="margin-top:-1.8rem;margin-bottom:2.6rem"></p>
+
+  <section>
+    <p class="eats-kicker">01 &middot; how I rate</p>
+    <h2>Mostly threes</h2>
+    <p class="eats-lede" id="films-dist-lede"></p>
+    <div id="films-dist"></div>
+  </section>
+
+  <section>
+    <p class="eats-kicker">02 &middot; the pattern</p>
+    <h2>Two quick looks</h2>
+    <p class="eats-lede">
+      Each dot is a film (ratings come in half-star steps, so the dots are nudged apart vertically to stay visible).
+      The line is a smoothed trend with a 95% band. On the left: does the year a film
+      came out line up with my rating? On the right: do I reward long films?
+    </p>
+    <div class="eats-scatter-grid">
+      <div>
+        <h3>Rating vs. release year</h3>
+        <div id="films-scatter-year"></div>
+        <p class="eats-note" id="films-scatter-year-note"></p>
+      </div>
+      <div>
+        <h3>Rating vs. runtime</h3>
+        <div id="films-scatter-runtime"></div>
+        <p class="eats-note" id="films-scatter-runtime-note"></p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="eats-kicker">03 &middot; by decade</p>
+    <h2>Where the good stuff is</h2>
+    <p class="eats-lede">
+      Average stars for the films from each decade, with 95% confidence intervals (wide where I've seen few).
+      What I watch is not a random sample of film history: the older films here are mostly ones I chose because
+      they're considered classics.
+    </p>
+    <div id="films-decades"></div>
+  </section>
+
+  <section>
+    <p class="eats-kicker">04 &middot; by genre</p>
+    <h2>What I rate highest</h2>
+    <p class="eats-lede" id="films-genres-lede"></p>
+    <div id="films-genres"></div>
+  </section>
+
+  <section>
+    <p class="eats-kicker">05 &middot; directors</p>
+    <h2>Repeat directors</h2>
+    <p class="eats-lede">Everyone I've rated three or more films by, most-watched first. The bar is the average star rating out of 5.</p>
+    <div id="films-directors" class="eats-rows"></div>
+  </section>
+
+  <section>
+    <p class="eats-kicker">06 &middot; the list</p>
+    <h2>Everything I've rated</h2>
+    <div class="eats-controls">
+      <div class="eats-group" id="films-tabs" role="group" aria-label="Star rating"></div>
+      <input id="films-q" class="eats-search" type="search" placeholder="title, director, genre or year" aria-label="Search films">
+    </div>
+    <ol id="films-list" class="eats-list"></ol>
+    <div id="films-more" class="eats-more"></div>
+    <p class="eats-note">&hearts; = a film I've liked on Letterboxd. Genre, director, language and runtime come from Wikidata (public, CC0), matched by title and year; a few TV docuseries and stand-up specials have no record there.</p>
+  </section>
+
+  <section>
+    <p class="eats-kicker">07 &middot; the model</p>
+    <h2>What lines up with how I rate a film?</h2>
+    <p class="eats-lede">
+      I put the star rating on the left of a regression and tried a few things on the right: how old the film is,
+      whether it wasn't made in English, how long it runs, and its genres. It's exploratory: about 300 films,
+      observational, nothing causal. Dots are effects in stars with 95% confidence intervals, holding the
+      other things fixed; fuchsia means the interval clears zero.
+    </p>
+    <div id="films-forest"></div>
+    <ul id="films-takes" class="eats-takes"></ul>
+
+    <h3>How predictable am I?</h3>
+    <p class="eats-lede" id="films-fit"></p>
+    <p class="eats-note">
+      Most of my ratings were entered in a few big catch-up batches, so there's no reliable "when I watched it" to chart.
+      I've left out my written reviews on purpose; they're on Letterboxd.
+    </p>
+  </section>
+</div>
+
+<script src="{{ '/assets/films/films.js' | relative_url | bust_file_cache }}" defer></script>

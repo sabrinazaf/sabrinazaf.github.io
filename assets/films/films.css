@@ -1,0 +1,16 @@
+/* /films/ page: reuses the shared look from assets/eats/eats.css (loaded first). Lives outside
+   assets/css/ on purpose so the deploy's PurgeCSS step leaves it alone. */
+
+.eats .films-item {
+  grid-template-columns: 78px 1fr;
+}
+
+.eats .films-item .eats-rank {
+  font-size: 1.15rem;
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .eats .films-item { grid-template-columns: 64px 1fr; }
+  .eats .films-item .eats-rank { font-size: 1rem; }
+}
